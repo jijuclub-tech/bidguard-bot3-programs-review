@@ -1,0 +1,126 @@
+classic|-|터키 행진곡|Rondo alla Turca Turkish March|볼프강 아마데우스 모차르트|Wolfgang Amadeus Mozart|900|alla turca;turkish march;터키 행진곡|mozart;모차르트
+classic|-|아베 마리아|Ave Maria|프란츠 슈베르트|Franz Schubert|900||schubert;슈베르트
+classic|-|사계 중 봄|The Four Seasons Spring|안토니오 비발디|Antonio Vivaldi|900|spring;봄|vivaldi;비발디
+classic|-|사계 중 겨울|The Four Seasons Winter|안토니오 비발디|Antonio Vivaldi|900|winter;겨울|vivaldi;비발디
+classic|-|월광 소나타|Moonlight Sonata|루트비히 판 베토벤|Ludwig van Beethoven|1000|월광|beethoven;베토벤
+classic|-|비창 소나타|Pathétique Sonata|루트비히 판 베토벤|Ludwig van Beethoven|1000|pathetique;pathétique;비창|beethoven;베토벤
+classic|-|운명 교향곡|Symphony No. 5 Fate|루트비히 판 베토벤|Ludwig van Beethoven|1800|symphony no. 5;symphony no 5;운명|beethoven;베토벤
+classic|-|환희의 송가|Ode to Joy|루트비히 판 베토벤|Ludwig van Beethoven|1500|ode to joy;환희의 송가;합창|beethoven;베토벤
+classic|-|신세계 교향곡 2악장|New World Symphony Largo|안토닌 드보르자크|Antonín Dvořák|1500|new world;신세계|dvorak;dvořák;드보르자크
+classic|-|헝가리 무곡 5번|Hungarian Dance No. 5|요하네스 브람스|Johannes Brahms|600|hungarian dance;헝가리 무곡|brahms;브람스
+classic|-|라 캄파넬라|La Campanella|프란츠 리스트|Franz Liszt|900||liszt;리스트
+classic|-|사랑의 꿈 3번|Liebestraum No. 3|프란츠 리스트|Franz Liszt|900|liebestraum;사랑의 꿈|liszt;리스트
+classic|-|녹턴 Op.9 No.2|Nocturne Op. 9 No. 2|프레데리크 쇼팽|Frédéric Chopin|900|nocturne;녹턴|chopin;쇼팽
+classic|-|빗방울 전주곡|Raindrop Prelude|프레데리크 쇼팽|Frédéric Chopin|900|raindrop;빗방울|chopin;쇼팽
+classic|-|이별의 곡|Étude Op. 10 No. 3 Tristesse|프레데리크 쇼팽|Frédéric Chopin|900|etude;étude;이별의 곡|chopin;쇼팽
+classic|-|즉흥 환상곡|Fantaisie-Impromptu|프레데리크 쇼팽|Frédéric Chopin|900|fantaisie;impromptu;즉흥 환상곡|chopin;쇼팽
+classic|-|영웅 폴로네이즈|Heroic Polonaise|프레데리크 쇼팽|Frédéric Chopin|900|polonaise;폴로네이즈|chopin;쇼팽
+classic|-|사랑의 인사|Salut d'amour|에드워드 엘가|Edward Elgar|600|salut d'amour;사랑의 인사|elgar;엘가
+classic|-|위풍당당 행진곡|Pomp and Circumstance March No. 1|에드워드 엘가|Edward Elgar|900|pomp and circumstance;위풍당당|elgar;엘가
+classic|-|달빛|Clair de Lune|클로드 드뷔시|Claude Debussy|900|clair de lune;달빛|debussy;드뷔시
+classic|-|G선상의 아리아|Air on the G String|요한 제바스티안 바흐|Johann Sebastian Bach|900|air on the g string;g선상의 아리아|bach;바흐
+classic|-|토카타와 푸가 d단조|Toccata and Fugue in D minor|요한 제바스티안 바흐|Johann Sebastian Bach|1200|toccata;토카타|bach;바흐
+classic|-|예수 인간 소망의 기쁨|Jesu, Joy of Man's Desiring|요한 제바스티안 바흐|Johann Sebastian Bach|900|jesu;joy of man|bach;바흐
+classic|-|푸른 도나우|The Blue Danube|요한 슈트라우스 2세|Johann Strauss II|900|blue danube;푸른 도나우|strauss;슈트라우스
+classic|-|라데츠키 행진곡|Radetzky March|요한 슈트라우스 1세|Johann Strauss I|600|radetzky;라데츠키|strauss;슈트라우스
+classic|-|카르멘 하바네라|Carmen Habanera|조르주 비제|Georges Bizet|700|habanera;하바네라|bizet;비제
+classic|-|투우사의 노래|Toreador Song|조르주 비제|Georges Bizet|700|toreador;toréador;투우사|bizet;비제
+classic|-|개선 행진곡|Triumphal March Aida|주세페 베르디|Giuseppe Verdi|700|aida;아이다;개선 행진곡|verdi;베르디
+classic|-|축배의 노래|Libiamo ne' lieti calici|주세페 베르디|Giuseppe Verdi|700|libiamo;축배의 노래|verdi;베르디
+classic|-|공주는 잠 못 이루고|Nessun dorma|자코모 푸치니|Giacomo Puccini|700|nessun dorma;공주는 잠 못 이루고|puccini;푸치니
+classic|-|어떤 개인 날|Un bel dì vedremo|자코모 푸치니|Giacomo Puccini|700|un bel di;un bel dì;어떤 개인 날|puccini;푸치니
+classic|-|볼레로|Boléro|모리스 라벨|Maurice Ravel|1100|bolero;boléro;볼레로|ravel;라벨
+classic|-|몰다우|Vltava The Moldau|베드르지흐 스메타나|Bedřich Smetana|1200|moldau;vltava;몰다우|smetana;스메타나
+classic|-|죽음의 무도|Danse Macabre|카미유 생상스|Camille Saint-Saëns|900|danse macabre;죽음의 무도|saint-saens;saint-saëns;생상스
+classic|-|백조|The Swan|카미유 생상스|Camille Saint-Saëns|600|the swan;le cygne;백조|saint-saens;saint-saëns;생상스
+classic|-|백조의 호수 정경|Swan Lake Scene|표트르 차이콥스키|Pyotr Tchaikovsky|900|swan lake;백조의 호수|tchaikovsky;차이콥스키
+classic|-|꽃의 왈츠|Waltz of the Flowers|표트르 차이콥스키|Pyotr Tchaikovsky|900|waltz of the flowers;꽃의 왈츠|tchaikovsky;차이콥스키
+classic|-|피아노 협주곡 2번|Piano Concerto No. 2|세르게이 라흐마니노프|Sergei Rachmaninoff|2000|piano concerto no. 2;piano concerto no 2;피아노 협주곡 2번|rachmaninoff;rachmaninov;라흐마니노프
+classic|-|아다지에토|Adagietto Symphony No. 5|구스타프 말러|Gustav Mahler|1200|adagietto;아다지에토|mahler;말러
+classic|-|사랑의 슬픔|Liebesleid|프리츠 크라이슬러|Fritz Kreisler|600|liebesleid;사랑의 슬픔|kreisler;크라이슬러
+classic|-|아라베스크 1번|Arabesque No. 1|클로드 드뷔시|Claude Debussy|600|arabesque;아라베스크|debussy;드뷔시
+classic|-|솔베이지의 노래|Solveig's Song|에드바르 그리그|Edvard Grieg|600|solveig;솔베이지|grieg;그리그
+classic|-|산 왕의 동굴에서|In the Hall of the Mountain King|에드바르 그리그|Edvard Grieg|600|mountain king;산 왕의 동굴|grieg;그리그
+classic|-|파반느|Pavane pour une infante défunte|모리스 라벨|Maurice Ravel|900|pavane;파반느|ravel;라벨
+classic|-|짐노페디 1번|Gymnopédie No. 1|에릭 사티|Erik Satie|600|gymnopedie;gymnopédie;짐노페디|satie;사티
+classic|-|트로이메라이|Träumerei|로베르트 슈만|Robert Schumann|600|traumerei;träumerei;트로이메라이|schumann;슈만
+classic|-|자장가|Wiegenlied Lullaby|요하네스 브람스|Johannes Brahms|600|wiegenlied;lullaby;자장가|brahms;브람스
+classic|-|아이네 클라이네 나흐트무지크|Eine kleine Nachtmusik|볼프강 아마데우스 모차르트|Wolfgang Amadeus Mozart|1100|eine kleine;아이네 클라이네|mozart;모차르트
+classic|-|피가로의 결혼 서곡|The Marriage of Figaro Overture|볼프강 아마데우스 모차르트|Wolfgang Amadeus Mozart|600|figaro;피가로|mozart;모차르트
+classic|-|마술피리 밤의 여왕 아리아|Queen of the Night Aria|볼프강 아마데우스 모차르트|Wolfgang Amadeus Mozart|600|queen of the night;밤의 여왕|mozart;모차르트
+classic|-|할렐루야|Hallelujah Chorus|게오르크 프리드리히 헨델|George Frideric Handel|700|hallelujah;할렐루야|handel;헨델
+classic|-|라르고|Ombra mai fu Largo|게오르크 프리드리히 헨델|George Frideric Handel|700|ombra mai fu;largo;라르고|handel;헨델
+classic|-|사랑의 기쁨|Plaisir d'amour|장 폴 에지디우스 마르티니|Jean-Paul-Égide Martini|600|plaisir d'amour;사랑의 기쁨|martini;마르티니
+classic|-|카치니 아베 마리아|Ave Maria Caccini|줄리오 카치니|Giulio Caccini|600|ave maria;아베 마리아|caccini;카치니
+ost|-|문 리버|Moon River|헨리 맨시니|Henry Mancini|600|moon river;문 리버|mancini;맨시니;audrey hepburn;오드리 헵번
+ost|-|시네마 천국 사랑의 테마|Cinema Paradiso Love Theme|엔니오 모리코네|Ennio Morricone|700|cinema paradiso;시네마 천국|morricone;모리코네
+ost|-|가브리엘의 오보에|Gabriel's Oboe|엔니오 모리코네|Ennio Morricone|600|gabriel's oboe;가브리엘의 오보에|morricone;모리코네
+ost|-|라라의 테마|Lara's Theme|모리스 자르|Maurice Jarre|600|lara's theme;라라의 테마|jarre;자르
+ost|-|쉰들러 리스트 테마|Theme from Schindler's List|존 윌리엄스|John Williams|600|schindler;쉰들러|williams;윌리엄스;perlman;펄먼
+ost|-|스타워즈 메인 테마|Star Wars Main Theme|존 윌리엄스|John Williams|600|star wars;스타워즈|williams;윌리엄스
+ost|-|해리 포터 헤드윅 테마|Hedwig's Theme|존 윌리엄스|John Williams|600|hedwig;헤드윅|williams;윌리엄스
+ost|-|캐리비안의 해적 He's a Pirate|He's a Pirate|한스 짐머|Hans Zimmer|600|pirate;해적|zimmer;짐머
+ost|-|인터스텔라 콘필드 체이스|Cornfield Chase|한스 짐머|Hans Zimmer|600|cornfield chase;콘필드|zimmer;짐머
+ost|-|시티 오브 스타즈|City of Stars|라라랜드|La La Land|600|city of stars;시티 오브 스타즈|ryan gosling;라라랜드;la la land
+ost|-|메이 잇 비|May It Be|엔야|Enya|600|may it be;메이 잇 비|enya;엔야
+ost|-|언제나 몇 번이라도|Always With Me|키무라 유미|Yumi Kimura|700|always with me;いつも何度でも;언제나 몇 번이라도|yumikimura;木村弓;기무라 유미
+ost|-|인생의 회전목마|Merry-Go-Round of Life|히사이시 조|Joe Hisaishi|700|merry-go-round of life;人生のメリーゴーランド;인생의 회전목마|hisaishi;joehisaishi;久石譲;히사이시
+ost|-|산책|Stroll Totoro Sanpo|아즈미 준|Azumi Inoue|600|さんぽ;sanpo;산책;stroll;tonari no totoro|inoue;井上あずみ;이노우에;totoro;토토로
+ost|-|캔 유 필 더 러브 투나잇|Can You Feel the Love Tonight|엘튼 존|Elton John|600|can you feel the love tonight|eltonjohn;엘튼 존;lion king;라이온 킹
+ost|-|파트 오브 유어 월드|Part of Your World|제이미 리 커티스|Jodi Benson|600|part of your world;파트 오브 유어 월드|jodibenson;little mermaid;인어공주
+ost|-|뷰티 앤드 더 비스트|Beauty and the Beast|셀린 디옹|Celine Dion|600|beauty and the beast;미녀와 야수|celinedion;peabobryson;셀린 디옹
+ost|-|마이 페이버릿 씽즈|My Favorite Things|사운드 오브 뮤직|The Sound of Music|600|my favorite things;my favourite things|julie andrews;줄리 앤드류스;sound of music;사운드 오브 뮤직
+ost|-|도레미 송|Do-Re-Mi|사운드 오브 뮤직|The Sound of Music|600|do-re-mi;do re mi;도레미|julie andrews;줄리 앤드류스;sound of music;사운드 오브 뮤직
+ost|-|오버 더 레인보우|Over the Rainbow|주디 갈런드|Judy Garland|600|over the rainbow;오버 더 레인보우|judygarland;주디 갈란드;wizard of oz;오즈의 마법사
+ost|-|애즈 타임 고즈 바이|As Time Goes By|도일리 윌슨|Dooley Wilson|600|as time goes by;애즈 타임 고즈 바이|dooleywilson;casablanca;카사블랑카
+ost|-|쉘부르의 우산|I Will Wait for You|미셸 르그랑|Michel Legrand|600|i will wait for you;쉘부르;cherbourg|legrand;르그랑
+ost|-|태양은 가득히|Plein Soleil Theme|니노 로타|Nino Rota|600|plein soleil;태양은 가득히|rota;로타;alain delon
+ost|-|대부 사랑의 테마|The Godfather Love Theme|니노 로타|Nino Rota|600|godfather;대부|rota;로타
+ost|-|미션 임파서블 테마|Mission Impossible Theme|랄로 쉬프린|Lalo Schifrin|600|mission impossible;미션 임파서블|schifrin;쉬프린;mission impossible
+ost|-|007 제임스 본드 테마|James Bond Theme|몬티 노먼|Monty Norman|600|james bond;007|norman;노먼;john barry
+ost|-|어 타임 포 어스|A Time for Us|니노 로타|Nino Rota|600|a time for us;romeo and juliet;로미오와 줄리엣|rota;로타;henrymancini
+event|-|결혼 행진곡|Wedding March|펠릭스 멘델스존|Felix Mendelssohn|700|wedding march;결혼 행진곡|mendelssohn;멘델스존
+event|-|신부 입장 행진곡|Bridal Chorus Here Comes the Bride|리하르트 바그너|Richard Wagner|600|bridal chorus;here comes the bride;신부 입장|wagner;바그너
+event|-|졸업 행진곡|Graduation March Pomp and Circumstance|에드워드 엘가|Edward Elgar|700|pomp and circumstance;graduation;졸업|elgar;엘가
+event|-|석별의 정|Auld Lang Syne|스코틀랜드 민요|Scottish Folk Song|600|auld lang syne;석별의 정|robertburns;scottish;스코틀랜드
+event|-|징글벨|Jingle Bells|제임스 로드 피어폰트|James Lord Pierpont|600|jingle bells;징글벨|pierpont;피어폰트;christmas;캐럴
+event|-|고요한 밤 거룩한 밤|Silent Night|프란츠 크사버 그루버|Franz Xaver Gruber|600|silent night;고요한 밤|gruber;그루버;christmas;캐럴
+event|-|기쁘다 구주 오셨네|Joy to the World|게오르크 프리드리히 헨델|George Frideric Handel|600|joy to the world;기쁘다 구주|handel;헨델;christmas;캐럴
+event|-|루돌프 사슴코|Rudolph the Red-Nosed Reindeer|진 오트리|Gene Autry|600|rudolph;루돌프|geneautry;christmas;캐럴
+event|-|생일 축하합니다|Happy Birthday to You|밀드레드 힐|Mildred J. Hill|600|happy birthday;생일 축하|hill;힐;birthday;생일
+event|-|오 필승 코리아|Oh Pilseung Korea|윤도현 밴드|YB|600|오 필승 코리아;o pilseung korea;pilseung|yb;윤도현
+event|-|대~한민국|Dae Han Min Guk|붉은악마 응원가|Red Devils|600|대한민국;대~한민국;dae han min guk|redevils;붉은악마;worldcup;월드컵
+event|-|스승의 은혜|Teacher's Grace|한국 동요|Korean Children's Song|600|스승의 은혜;스승의은혜|스승;teacher;동요
+event|-|어머니 은혜|Mother's Grace|한국 동요|Korean Children's Song|600|어머니 은혜;어머님 은혜|어머니;mother;동요
+event|-|졸업식 노래|Graduation Song|한국 동요|Korean Children's Song|600|졸업식 노래;졸업식노래|졸업;graduation;동요
+event|-|애국가|Aegukga National Anthem|안익태|Ahn Eak-tai|600|애국가;aegukga;national anthem|안익태;ahneaktai;korea;대한민국
+event|-|아리랑|Arirang|한국 민요|Korean Folk Song|700|아리랑;arirang|민요;folk;korea
+event|-|도라지 타령|Doraji Taryeong|한국 민요|Korean Folk Song|700|도라지 타령;도라지타령;doraji|민요;folk;korea
+event|-|강강술래|Ganggangsullae|한국 민요|Korean Folk Song|700|강강술래;ganggangsullae|민요;folk;korea
+military|-|전우여 잘 자라|Jeonuyeo Jal Jara|군가|Military Song|600|전우여 잘 자라;전우야 잘 자라|군가;military;국군
+military|-|육군가|Army Song|군가|Military Song|600|육군가|군가;army;육군
+military|-|해군가|Navy Song|군가|Military Song|600|해군가|군가;navy;해군
+military|-|공군가|Air Force Song|군가|Military Song|600|공군가|군가;airforce;공군
+military|-|해병대가|Marine Corps Song|군가|Military Song|600|해병대가;해병대 군가|군가;marine;해병
+military|-|멸공의 횃불|Myeolgong-ui Hwaetbul|군가|Military Song|600|멸공의 횃불|군가;military;국군
+military|-|승리의 함성|Victory Shout|군가|Military Song|600|승리의 함성|군가;military;국군
+military|-|늙은 군인의 노래|Song of an Old Soldier|군가|Military Song|600|늙은 군인의 노래|군가;military;김광석
+military|-|팔도 사나이|Paldo Sanai|군가|Military Song|600|팔도 사나이|군가;military;국군
+military|-|행군의 아침|Marching Morning|군가|Military Song|600|행군의 아침|군가;military;국군
+military|-|용진가|Yongjinga|군가|Military Song|600|용진가|군가;military;국군
+military|-|전선야곡|Jeonseon Yagok|현인|Hyun In|600|전선야곡|현인;hyunin
+military|-|진짜 사나이|Real Man|군가|Military Song|600|진짜 사나이|군가;military;국군
+military|-|사나이 한평생|Sanai Hanpyeongsaeng|군가|Military Song|600|사나이 한평생|군가;military;국군
+military|-|통일 행진곡|Unification March|군가|Military Song|600|통일 행진곡|군가;military;국군
+ai|US|하우 워즈 아이 서포즈드 투 노|How Was I Supposed to Know|자니아 모네|Xania Monet|600|how was i supposed to know|xaniamonet
+ai|US|렛 고 렛 비|Let Go, Let Be|자니아 모네|Xania Monet|600|let go, let be;let go let be|xaniamonet
+ai|US|워크 마이 워크|Walk My Walk|브레이킹 러스트|Breaking Rust|600|walk my walk|breakingrust
+ai|US|리빈 온 보로우드 타임|Livin' on Borrowed Time|브레이킹 러스트|Breaking Rust|600|livin' on borrowed time;living on borrowed time|breakingrust
+ai|US|더스트 온 더 윈드|Dust on the Wind|더 벨벳 선다운|The Velvet Sundown|600|dust on the wind|velvetsundown
+ai|US|플로팅 온 에코즈|Floating On Echoes|더 벨벳 선다운|The Velvet Sundown|600|floating on echoes|velvetsundown
+ai|US|스모크 앤 미러스|Smoke & Mirrors|더 벨벳 선다운|The Velvet Sundown|600|smoke & mirrors;smoke and mirrors|velvetsundown
+ai|DE|페어크날트 인 아이넨 탈호안|Verknallt in einen Talahon|부터브로|Butterbro|600|verknallt in einen talahon|butterbro
+ai|US|하트 온 마이 슬리브|Heart on My Sleeve|고스트라이터977|Ghostwriter977|600|heart on my sleeve|ghostwriter
+ai|US|비비엘 드리지|BBL Drizzy|메트로 부민|Metro Boomin|600|bbl drizzy|metroboomin
+ai|GB|대디스 카|Daddy's Car|소니 CSL 플로 머신즈|Sony CSL Flow Machines|600|daddy's car|flowmachines;sonycsl;skygge
+ai|US|브레이크 프리|Break Free|테리 사우던|Taryn Southern|600|break free|tarynsouthern

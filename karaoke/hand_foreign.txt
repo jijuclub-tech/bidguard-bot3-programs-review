@@ -1,0 +1,223 @@
+foreign|US|썸원 라이크 유|Someone Like You|아델|Adele
+foreign|US|헬로|Hello|아델|Adele
+foreign|US|롤링 인 더 딥|Rolling in the Deep|아델|Adele
+foreign|US|이지 온 미|Easy on Me|아델|Adele
+foreign|US|퍼펙트|Perfect|에드 시런|Ed Sheeran
+foreign|US|셰이프 오브 유|Shape of You|에드 시런|Ed Sheeran
+foreign|US|띵킹 아웃 라우드|Thinking Out Loud|에드 시런|Ed Sheeran
+foreign|US|포토그래프|Photograph|에드 시런|Ed Sheeran
+foreign|US|저스트 더 웨이 유 아|Just the Way You Are|브루노 마스|Bruno Mars
+foreign|US|그레네이드|Grenade|브루노 마스|Bruno Mars
+foreign|US|락트 아웃 오브 헤븐|Locked Out of Heaven|브루노 마스|Bruno Mars
+foreign|US|웬 아이 워즈 유어 맨|When I Was Your Man|브루노 마스|Bruno Mars
+foreign|US|업타운 펑크|Uptown Funk|마크 론슨|Mark Ronson
+foreign|US|러브 스토리|Love Story|테일러 스위프트|Taylor Swift
+foreign|US|블랭크 스페이스|Blank Space|테일러 스위프트|Taylor Swift
+foreign|US|셰이크 잇 오프|Shake It Off|테일러 스위프트|Taylor Swift
+foreign|US|애티 히어로|Anti-Hero|테일러 스위프트|Taylor Swift
+foreign|US|배드 가이|bad guy|빌리 아일리시|Billie Eilish
+foreign|US|오션 아이즈|Ocean Eyes|빌리 아일리시|Billie Eilish
+foreign|US|러블리|lovely|빌리 아일리시|Billie Eilish
+foreign|US|옐로|Yellow|콜드플레이|Coldplay
+foreign|US|비바 라 비다|Viva La Vida|콜드플레이|Coldplay
+foreign|US|픽스 유|Fix You|콜드플레이|Coldplay
+foreign|US|더 사이언티스트|The Scientist|콜드플레이|Coldplay
+foreign|US|슈가|Sugar|마룬 5|Maroon 5
+foreign|US|메모리즈|Memories|마룬 5|Maroon 5
+foreign|US|쉬 윌 비 러브드|She Will Be Loved|마룬 5|Maroon 5
+foreign|US|씨 유 어게인|See You Again|찰리 푸스|Charlie Puth
+foreign|US|어텐션|Attention|찰리 푸스|Charlie Puth
+foreign|US|위 돈트 토크 애니모어|We Don't Talk Anymore|찰리 푸스|Charlie Puth
+foreign|US|블라인딩 라이츠|Blinding Lights|더 위켄드|The Weeknd
+foreign|US|세이브 유어 티어스|Save Your Tears|더 위켄드|The Weeknd
+foreign|US|레비테이팅|Levitating|두아 리파|Dua Lipa
+foreign|US|돈트 스타트 나우|Don't Start Now|두아 리파|Dua Lipa
+foreign|US|빌리버|Believer|이매진 드래곤스|Imagine Dragons
+foreign|US|래디오액티브|Radioactive|이매진 드래곤스|Imagine Dragons
+foreign|US|썬더|Thunder|이매진 드래곤스|Imagine Dragons
+foreign|US|섈로우|Shallow|레이디 가가|Lady Gaga
+foreign|US|포커 페이스|Poker Face|레이디 가가|Lady Gaga
+foreign|US|배드 로맨스|Bad Romance|레이디 가가|Lady Gaga
+foreign|US|로어|Roar|케이티 페리|Katy Perry
+foreign|US|파이어워크|Firework|케이티 페리|Katy Perry
+foreign|US|베이비|Baby|저스틴 비버|Justin Bieber
+foreign|US|러브 유어셀프|Love Yourself|저스틴 비버|Justin Bieber
+foreign|US|스테이 위드 미|Stay with Me|샘 스미스|Sam Smith
+foreign|US|섬원 유 러브드|Someone You Loved|루이스 카팔디|Lewis Capaldi
+foreign|US|보헤미안 랩소디|Bohemian Rhapsody|퀸|Queen
+foreign|US|돈트 스탑 미 나우|Don't Stop Me Now|퀸|Queen
+foreign|US|위 아 더 챔피언스|We Are the Champions|퀸|Queen
+foreign|US|렛 잇 비|Let It Be|비틀즈|The Beatles
+foreign|US|헤이 주드|Hey Jude|비틀즈|The Beatles
+foreign|US|예스터데이|Yesterday|비틀즈|The Beatles
+foreign|US|빌리 진|Billie Jean|마이클 잭슨|Michael Jackson
+foreign|US|스릴러|Thriller|마이클 잭슨|Michael Jackson
+foreign|US|힐 더 월드|Heal the World|마이클 잭슨|Michael Jackson
+foreign|US|댄싱 퀸|Dancing Queen|아바|ABBA
+foreign|US|맘마 미아|Mamma Mia|아바|ABBA
+foreign|US|티어스 인 헤븐|Tears in Heaven|에릭 클랩튼|Eric Clapton
+foreign|US|마이 하트 윌 고 온|My Heart Will Go On|셀린 디옹|Celine Dion
+foreign|US|아이 윌 올웨이즈 러브 유|I Will Always Love You|휘트니 휴스턴|Whitney Houston
+foreign|US|이매진|Imagine|존 레논|John Lennon
+foreign|US|플라잉 위다웃 윙스|Flying Without Wings|웨스트라이프|Westlife
+foreign|US|마이 러브|My Love|웨스트라이프|Westlife
+foreign|US|아이 원트 잇 댓 웨이|I Want It That Way|백스트리트 보이즈|Backstreet Boys
+foreign|US|호텔 캘리포니아|Hotel California|이글스|Eagles
+foreign|US|잇츠 마이 라이프|It's My Life|본 조비|Bon Jovi
+foreign|US|원더월|Wonderwall|오아시스|Oasis
+foreign|US|돈트 스탑 빌리빙|Don't Stop Believin'|저니|Journey
+foreign|US|올 아이 원트 포 크리스마스 이즈 유|All I Want for Christmas Is You|머라이어 캐리|Mariah Carey
+foreign|US|유어 송|Your Song|엘튼 존|Elton John
+foreign|US|왓 어 원더풀 월드|What a Wonderful World|루이 암스트롱|Louis Armstrong
+foreign|US|마이 웨이|My Way|프랭크 시나트라|Frank Sinatra
+foreign|US|더 사운드 오브 사일런스|The Sound of Silence|사이먼 앤 가펑클|Simon & Garfunkel
+foreign|US|예스터데이 원스 모어|Yesterday Once More|카펜터스|Carpenters
+foreign|US|아이 라이크 미 베터|I Like Me Better|라우브|Lauv
+foreign|US|드라이버스 라이선스|drivers license|올리비아 로드리고|Olivia Rodrigo
+foreign|US|애즈 잇 워즈|As It Was|해리 스타일스|Harry Styles
+foreign|US|플라워스|Flowers|마일리 사이러스|Miley Cyrus
+foreign|US|하이 호프스|High Hopes|패닉! 앳 더 디스코|Panic! At The Disco
+foreign|US|카운팅 스타즈|Counting Stars|원리퍼블릭|OneRepublic
+foreign|US|하프 라이크 미|Havana|카밀라 카베요|Camila Cabello
+foreign|US|디스패시토|Despacito|루이스 폰시|Luis Fonsi
+foreign|US|시 오브 러브|Sea of Love|캣 파워|Cat Power
+foreign|US|토탈 이클립스 오브 더 하트|Total Eclipse of the Heart|보니 타일러|Bonnie Tyler
+foreign|US|테이크 미 홈 컨트리 로드|Take Me Home, Country Roads|존 덴버|John Denver
+foreign|US|스탠드 바이 미|Stand by Me|벤 이 킹|Ben E. King
+foreign|US|마이 퍼니 발렌타인|My Funny Valentine|쳇 베이커|Chet Baker
+foreign|US|플라이 미 투 더 문|Fly Me to the Moon|프랭크 시나트라|Frank Sinatra
+foreign|US|칸트 헬프 폴링 인 러브|Can't Help Falling in Love|엘비스 프레슬리|Elvis Presley
+foreign|US|하트브레이크 호텔|Heartbreak Hotel|엘비스 프레슬리|Elvis Presley
+foreign|US|세븐 네이션 아미|Seven Nation Army|화이트 스트라입스|The White Stripes
+foreign|US|인 디 엔드|In the End|린킨 파크|Linkin Park
+foreign|US|넘|Numb|린킨 파크|Linkin Park
+foreign|US|스모크 온 더 워터|Smoke on the Water|딥 퍼플|Deep Purple
+foreign|US|스테어웨이 투 헤븐|Stairway to Heaven|레드 제플린|Led Zeppelin
+foreign|US|에브리 브레스 유 테이크|Every Breath You Take|더 폴리스|The Police
+foreign|US|웨이크 미 업 웬 셉템버 엔즈|Wake Me Up When September Ends|그린 데이|Green Day
+foreign|US|센티멘탈 라이프|Faded|앨런 워커|Alan Walker
+foreign|US|시그널|Shape of My Heart|스팅|Sting
+foreign|US|언체인드 멜로디|Unchained Melody|라이처스 브라더스|The Righteous Brothers
+foreign|US|더 로즈|The Rose|베트 미들러|Bette Midler
+foreign|US|리멤버 미|Remember Me|미구엘|Miguel
+foreign|US|렛 잇 고|Let It Go|이디나 멘젤|Idina Menzel
+foreign|US|어 홀 뉴 월드|A Whole New World|피보 브라이슨|Peabo Bryson
+foreign|US|서클 오브 라이프|Circle of Life|엘튼 존|Elton John
+foreign|US|하쿠나 마타타|Hakuna Matata|라이온 킹|The Lion King
+foreign|US|유 레이즈 미 업|You Raise Me Up|웨스트라이프|Westlife
+foreign|US|웨이 백 인투 러브|Way Back Into Love|휴 그랜트|Hugh Grant
+foreign|US|굿 4 유|good 4 u|올리비아 로드리고|Olivia Rodrigo
+foreign|US|몬스터|Monster|빅뱅|Shawn Mendes
+foreign|US|트레저|Treasure|브루노 마스|Bruno Mars
+foreign|US|센더|Senorita|숀 멘데스|Shawn Mendes
+foreign|US|스틸 위드 유|Stitches|숀 멘데스|Shawn Mendes
+foreign|US|디 어더 사이드|Counting Stars|원리퍼블릭|OneRepublic
+
+foreign|CN|첨밀밀|甜蜜蜜|등려군|鄧麗君 Teresa Teng
+foreign|CN|월량대표아적심|月亮代表我的心|등려군|鄧麗君 Teresa Teng
+foreign|CN|아지재호니|我只在乎你|등려군|鄧麗君 Teresa Teng
+foreign|CN|하일군재래|何日君再來|등려군|鄧麗君 Teresa Teng
+foreign|CN|소성고사|小城故事|등려군|鄧麗君 Teresa Teng
+foreign|CN|천언만어|千言萬語|등려군|鄧麗君 Teresa Teng
+foreign|CN|칠리향|七里香|주걸륜|周杰倫 Jay Chou
+foreign|CN|청화자|青花瓷|주걸륜|周杰倫 Jay Chou
+foreign|CN|도향|稻香|주걸륜|周杰倫 Jay Chou
+foreign|CN|야곡|夜曲|주걸륜|周杰倫 Jay Chou
+foreign|CN|안정|安靜|주걸륜|周杰倫 Jay Chou
+foreign|CN|쌍절곤|雙截棍|주걸륜|周杰倫 Jay Chou
+foreign|CN|구구가|等你下課|주걸륜|周杰倫 Jay Chou
+foreign|CN|광년지외|光年之外|등자기|鄧紫棋 G.E.M.
+foreign|CN|비소불가|泡沫|등자기|鄧紫棋 G.E.M.
+foreign|CN|소화|小幸運|전복|田馥甄 Hebe Tien
+foreign|CN|명천 불해 자|明天你好|우월천|牛奶咖啡 Milk Coffee
+foreign|CN|난구|難忘今宵|이곡|李谷一 Li Guyi
+foreign|CN|아적가서 예수|老鼠愛大米|양신|楊臣剛 Yang Chengang
+foreign|CN|월량지상|月亮之上|봉황전기|鳳凰傳奇 Phoenix Legend
+foreign|CN|최염단|最炫民族風|봉황전기|鳳凰傳奇 Phoenix Legend
+foreign|CN|뇌광|像我這樣的人|모존|毛不易 Mao Buyi
+foreign|CN|소탈|消愁|모존|毛不易 Mao Buyi
+foreign|CN|친애적 열애적|親愛的你|이건|李健 Li Jian
+foreign|CN|전장안|傳奇|왕비|王菲 Faye Wong
+foreign|CN|인간|人間|왕비|王菲 Faye Wong
+foreign|CN|몽중인|夢中人|왕비|王菲 Faye Wong
+foreign|CN|합시|心願|왕걸|王傑 Dave Wong
+foreign|CN|이설애|愛很簡單|도철|陶喆 David Tao
+foreign|CN|나 불고|後來|유약영|劉若英 Rene Liu
+foreign|CN|타도 저|成全|유약영|劉若英 Rene Liu
+foreign|CN|기가 추|十年|진혁신|陳奕迅 Eason Chan
+foreign|CN|부 영|富士山下|진혁신|陳奕迅 Eason Chan
+foreign|CN|단 원|好久不見|진혁신|陳奕迅 Eason Chan
+foreign|CN|월 광|月光|왕력굉|王力宏 Leehom Wang
+foreign|CN|아 적 시 광|大城小愛|왕력굉|王力宏 Leehom Wang
+foreign|CN|야 래 향|夜來香|이향란|李香蘭 Li Xianglan
+foreign|CN|우 상 적|你的樣子|나대우|羅大佑 Luo Dayou
+
+foreign|VN|Nơi Này Có Anh|Nơi Này Có Anh|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Chúng Ta Không Thuộc Về Nhau|Chúng Ta Không Thuộc Về Nhau|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Hãy Trao Cho Anh|Hãy Trao Cho Anh|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Chạy Ngay Đi|Chạy Ngay Đi|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Có Chắc Yêu Là Đây|Có Chắc Yêu Là Đây|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Em Của Ngày Hôm Qua|Em Của Ngày Hôm Qua|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Lạc Trôi|Lạc Trôi|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Bông Hoa Chẳng Thuộc Về Ta|Bông Hoa Chẳng Thuộc Về Ta|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|See Tình|See Tình|호앙 투이 링|Hoàng Thùy Linh
+foreign|VN|Để Mị Nói Cho Mà Nghe|Để Mị Nói Cho Mà Nghe|호앙 투이 링|Hoàng Thùy Linh
+foreign|VN|Anh Nhà Ở Đâu Thế|Anh Nhà Ở Đâu Thế|아미|AMEE
+foreign|VN|Đen Đá Không Đường|Đen Đá Không Đường|아미|AMEE
+foreign|VN|Nàng Thơ|Nàng Thơ|호앙 쭝|Hoàng Dũng
+foreign|VN|Tình Đầu Quá Chén|Tình Đầu Quá Chén|쓰엉|Quang Hùng MasterD
+foreign|VN|Waiting For You|Waiting For You|모|MONO
+foreign|VN|Em Là Nhất|Em Là Nhất|쯔엉 지앙|Tuấn Hưng
+foreign|VN|Phía Sau Một Cô Gái|Phía Sau Một Cô Gái|수빈|Soobin Hoàng Sơn
+foreign|VN|Đế Vương|Đế Vương|딘 득 쩡|Đình Dũng
+foreign|VN|Thức Giấc|Thức Giấc|다 르엉|Da LAB
+foreign|VN|Từ Hôm Nay|Từ Hôm Nay|쯔엉 지앙|Chi Dân
+foreign|VN|Tháng Tư Là Lời Nói Dối Của Em|Tháng Tư Là Lời Nói Dối Của Em|하 아인 뚜언|Hà Anh Tuấn
+foreign|VN|Tình Yêu Màu Nắng|Tình Yêu Màu Nắng|도안 찐|Đoàn Thúy Trang
+foreign|VN|Mỹ Nhân|Mỹ Nhân|찐 찐|Chi Pu
+foreign|VN|Đừng Làm Trái Tim Anh Đau|Đừng Làm Trái Tim Anh Đau|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Muộn Rồi Mà Sao Còn|Muộn Rồi Mà Sao Còn|선 뚱 엠티피|Sơn Tùng M-TP
+foreign|VN|Mười Năm|Mười Năm|다 르엉|Đen Vâu
+foreign|VN|Bài Này Không Để Đi Diễn|Bài Này Không Để Đi Diễn|덴 부|Đen Vâu
+foreign|VN|Đi Về Nhà|Đi Về Nhà|덴 부|Đen Vâu
+foreign|VN|Cho Tôi Lang Thang|Cho Tôi Lang Thang|덴 부|Đen Vâu
+foreign|VN|Trúc Xinh|Trúc Xinh|미누|Minh Vương M4U
+foreign|VN|Vì Mẹ Anh Bắt Chia Tay|Vì Mẹ Anh Bắt Chia Tay|미우 레|Miu Lê
+foreign|VN|Cô Gái M52|Cô Gái M52|훙 닷|HuyR
+foreign|VN|Hồng Nhan|Hồng Nhan|자크|Jack
+foreign|VN|Bạc Phận|Bạc Phận|자크|Jack
+foreign|VN|Sài Gòn Hôm Nay Mưa|Sài Gòn Hôm Nay Mưa|호앙 두옹|Hoàng Duyên
+foreign|VN|Hương|Hương|반 마이 흐엉|Văn Mai Hương
+
+foreign|FR|라 비 앙 로즈|La Vie en Rose|에디트 피아프|Édith Piaf
+foreign|FR|밀로르|Milord|에디트 피아프|Édith Piaf
+foreign|FR|샹젤리제|Les Champs-Élysées|조 다상|Joe Dassin
+foreign|FR|라 메르|La Mer|샤를 트레네|Charles Trenet
+foreign|FR|세 시 봉|C'est si bon|이브 몽탕|Yves Montand
+foreign|FR|오 샹젤리제|Aux Champs-Élysées|조 다상|Joe Dassin
+foreign|FR|알로 알로 파파|Alors on danse|스트로마에|Stromae
+foreign|FR|파파우테|Papaoutai|스트로마에|Stromae
+foreign|IT|오 솔레 미오|O Sole Mio|엔리코 카루소|Enrico Caruso
+foreign|IT|푸니쿨리 푸니쿨라|Funiculì Funiculà|루치아노 파바로티|Luciano Pavarotti
+foreign|IT|산타 루치아|Santa Lucia|루치아노 파바로티|Luciano Pavarotti
+foreign|IT|토르나 아 수리엔토|Torna a Surriento|루치아노 파바로티|Luciano Pavarotti
+foreign|IT|콘 테 파르티로|Con te partirò|안드레아 보첼리|Andrea Bocelli
+foreign|IT|볼라레|Nel blu dipinto di blu Volare|도메니코 모두뇨|Domenico Modugno
+foreign|IT|치아오 벨라 치아오|Bella ciao|이브 몽탕|Bella Ciao
+foreign|ES|베사메 무초|Bésame Mucho|콘수엘로 벨라스케스|Consuelo Velázquez
+foreign|ES|라 쿠카라차|La Cucaracha|전통 민요|La Cucaracha
+foreign|ES|관타나메라|Guantanamera|호세이토 페르난데스|Guantanamera
+foreign|ES|라 팔로마|La Paloma|전통|La Paloma
+foreign|ES|엘 콘도르 파사|El Cóndor Pasa|사이먼 앤 가펑클|El Condor Pasa
+foreign|ES|칸투 포르 아모르|Hasta Siempre Comandante|카를로스 푸에블라|Carlos Puebla
+foreign|ES|맘보 이탈리아노|Mambo No. 5|램버트 빈센트|Lou Bega
+foreign|ES|웨이스트 오브 타임|Livin' la Vida Loca|리키 마틴|Ricky Martin
+foreign|ES|워터 폴리|Waka Waka|샤키라|Shakira
+foreign|ES|히프스 돈트 라이|Hips Don't Lie|샤키라|Shakira
+foreign|RU|카츄사|Katyusha|러시아 민요|Katyusha
+foreign|RU|백만 송이 장미|Миллион алых роз|알라 푸가초바|Alla Pugacheva
+foreign|RU|검은 눈동자|Очи чёрные|러시아 민요|Ochi Chernye
+foreign|RU|칼린카|Калинка|러시아 민요|Kalinka
+foreign|DE|리리 마를렌|Lili Marleen|라레 안데르센|Lale Andersen
+foreign|DE|에델바이스|Edelweiss|사운드 오브 뮤직|Edelweiss
+foreign|PH|에이 올 아이 에스크|Dust in the Wind|캔서스|Kansas
