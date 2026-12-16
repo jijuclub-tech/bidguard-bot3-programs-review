@@ -1,0 +1,9 @@
+# 실행 중에만 생기는 파일. 검수 저장소에는 넣지 않는다.
+*.db
+*.pyc
+logs/
+out/
+state/
+chrome_profile/
+shots/
+__pycache__/

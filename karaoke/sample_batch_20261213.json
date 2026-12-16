@@ -1,0 +1,1487 @@
+[
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:2Vv-BfVoq4g",
+  "source_url": "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:55:02+09:00",
+  "source_hash": "12141e79e233e9a606b919b521ce1da4132c4cdd7a16a8a2eb24b5d986a82118",
+  "payload": {
+   "title": "퍼펙트(Perfect)",
+   "artist": "에드 시런(Ed Sheeran)",
+   "category": "foreign",
+   "country": "US",
+   "video_id": "2Vv-BfVoq4g",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "eiDiKwbGfIY",
+     "title": "Ed Sheeran - Perfect Symphony [with Andrea Bocelli] (Official Music Video)",
+     "author": "Ed Sheeran",
+     "views": 572616114
+    },
+    {
+     "id": "iKzRIweSBLA",
+     "title": "Ed Sheeran - Perfect [Official Lyric Video]",
+     "author": "Ed Sheeran",
+     "views": 284792299
+    },
+    {
+     "id": "817P8W8-mGE",
+     "title": "Ed Sheeran - Perfect Duet (with Beyoncé) [Official Audio]",
+     "author": "Ed Sheeran",
+     "views": 248064020
+    },
+    {
+     "id": "cNGjD0VG4R8",
+     "title": "Ed Sheeran - Perfect",
+     "author": "LatinHype",
+     "views": 233196674
+    },
+    {
+     "id": "kPhpHvnnn0Q",
+     "title": "Ed Sheeran - Perfect (Lyrics)",
+     "author": "7clouds",
+     "views": 226511612
+    },
+    {
+     "id": "fezKpDFKf5U",
+     "title": "Ed Sheeran - Perfect (Live from the Mathematics Tour 2024)",
+     "author": "Ed Sheeran",
+     "views": 9166666
+    },
+    {
+     "id": "0bGE3IC-gDo",
+     "title": "紅髮艾德 Ed Sheeran - Perfect 完美無瑕 (華納官方中字版)",
+     "author": "華納音樂西洋日韓頻道",
+     "views": 8930426
+    },
+    {
+     "id": "tFXqkmGQaAw",
+     "title": "Ed Sheeran - Perfect (Lyrics) [Baby Im Dancing In The Dark]",
+     "author": "Kinz Ch.",
+     "views": 4859935
+    },
+    {
+     "id": "jRN24alY7K0",
+     "title": "Ed Sheeran ft. Andrea Bocelli - Perfect Symphony (Remastered)",
+     "author": "Ed Sheeran - Fan",
+     "views": 1644611
+    },
+    {
+     "id": "uLAkH1jy7x8",
+     "title": "Ed Sheeran - Perfect (Music Video)",
+     "author": "Finn Human",
+     "views": 1403468
+    }
+   ],
+   "alias": [
+    "Perfect"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:Ed Sheeran"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:FN7ALfpGxiI",
+  "source_url": "https://www.youtube.com/watch?v=FN7ALfpGxiI",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:55:21+09:00",
+  "source_hash": "a10ad090ea0f8d340f9684a6f3f94f6c4642ce848947e0f63dae6f50c20b5726",
+  "payload": {
+   "title": "너이 나이 꼬 아인(Nơi Này Có Anh)",
+   "artist": "선 뚱 엠티피(Sơn Tùng M-TP)",
+   "category": "foreign",
+   "country": "VN",
+   "video_id": "FN7ALfpGxiI",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "vLfgbnDvb_8",
+     "title": "NƠI NÀY CÓ ANH  |  PIANO | SƠN TÙNG _ MTP",
+     "author": "Vu Ngoc Tien",
+     "views": 2020846
+    },
+    {
+     "id": "zRGDSoQOU7s",
+     "title": "NƠI NÀY CÓ ANH - SƠN TÙNG M-TP ( SKY WAVE HẠ LONG 2025 ) HƠN 10000 KHÁN GIẢ",
+     "author": "Homestay Villa Resort Hạ Long",
+     "views": 485753
+    },
+    {
+     "id": "fF508xztoIU",
+     "title": "NƠI NÀY CÓ ANH   SƠN TÙNG M TP   BÁN KẾT TẬP 6 HOA HẬU HOÀN VŨ VIỆT NAM 2017   FULL HD",
+     "author": "Sơn Tùng M-TP Fan",
+     "views": 358212
+    },
+    {
+     "id": "5X14O5l16L8",
+     "title": "Sơn Tùng MTP - Nơi Này Có Anh (Việt Nam Lyrics | Subtitles)",
+     "author": "Subtify",
+     "views": 287942
+    },
+    {
+     "id": "3sau4m6pob0",
+     "title": "𝙈𝙞𝙣𝙚𝙘𝙧𝙖𝙛𝙩  - NƠI NÀY CÓ ANH - SƠN TÙNG MTP",
+     "author": "DuyKhang",
+     "views": 109933
+    },
+    {
+     "id": "McCG_9JuFBA",
+     "title": "[LIVE] Nơi Này Có Anh | Sơn Tùng M-Tp | Đại Hội Đoàn Kết FIT 2017",
+     "author": "VuMedia",
+     "views": 60400
+    },
+    {
+     "id": "aQ0Y3wUbOOE",
+     "title": "Phonecert x Nơi Này Có Anh | Official Music Video | Son Tung M-TP it Hoang Dung",
+     "author": "Huân XD",
+     "views": 29726
+    },
+    {
+     "id": "qhGUwxTbDGI",
+     "title": "(FULL HD) SƠN TÙNG M-TP LIVE | NƠI NÀY CÓ ANH | OPPO CONCERT MƯA SAO BĂNG",
+     "author": "Xuân Tiền",
+     "views": 19782
+    },
+    {
+     "id": "8I-1ln3MsYY",
+     "title": "Sơn Tùng MTP-Nơi Này Có Anh Lyrics Original Song",
+     "author": "DTV music",
+     "views": 18000
+    }
+   ],
+   "alias": [
+    "Nơi Này Có Anh",
+    "Noi Nay Co Anh"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:Sơn Tùng M-TP Official"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:5eF8oOWtsk4",
+  "source_url": "https://www.youtube.com/watch?v=5eF8oOWtsk4",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "6205296da384ff35dab9a191fba70afcf78553a87ef4c876123315fe9ab16568",
+  "payload": {
+   "title": "첨밀밀(甜蜜蜜)",
+   "artist": "등려군(鄧麗君 - Teresa Teng)",
+   "category": "foreign",
+   "country": "CN",
+   "video_id": "5eF8oOWtsk4",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "9iRlk5uXhZQ",
+     "title": "【唱歌學中文】►鄧麗君 / 甜蜜蜜◀ ► Teresa Deng / Sweet ◀『夢裡見過你 笑得多甜蜜』【動態歌詞中文、拼音Lyrics】",
+     "author": "Sing Chinese Learn Chinese",
+     "views": 2232934
+    },
+    {
+     "id": "ASZmzhmCjcs",
+     "title": "甜蜜蜜 (Tian Mi Mi) - Teresa Teng [lyrics with pinyin]",
+     "author": "goldie",
+     "views": 1044945
+    },
+    {
+     "id": "lahaNotzBfc",
+     "title": "甜蜜蜜",
+     "author": "Teresa Teng - Topic",
+     "views": 821828
+    },
+    {
+     "id": "Uc7MYu0BRdg",
+     "title": "甜蜜蜜 - 鄧麗君【高音質｜動態歌詞｜Teresa Teng 25th Anniversary】",
+     "author": "回到80-90年代聽歌",
+     "views": 734722
+    },
+    {
+     "id": "tHpW1GHlDck",
+     "title": "邓丽君 - 甜蜜蜜",
+     "author": "Eyon Soh",
+     "views": 639482
+    },
+    {
+     "id": "DM08_EZdHHY",
+     "title": "甜蜜蜜 Tián Mì Mì  - The Most Classic of 邓丽君 Dèng Lìjū - Lyrics in Chinese /Pinyin/English",
+     "author": "Learn Chinese with Jingyi by Doing Something Else",
+     "views": 618377
+    },
+    {
+     "id": "aiJ9wrtWPis",
+     "title": "甜蜜蜜〈華語〉鄧麗君〈卡拉伴奏版〉",
+     "author": "KaraOK4Ever",
+     "views": 296192
+    },
+    {
+     "id": "FXXok7n0CmQ",
+     "title": "1981君在前哨-鄧麗君-甜蜜蜜 Teresa Teng テレサ・テン",
+     "author": "TTV 台視官方頻道 TTV Official Channel",
+     "views": 205094
+    },
+    {
+     "id": "6uydndzl0dA",
+     "title": "鄧麗君   甜蜜蜜",
+     "author": "王松林",
+     "views": 137261
+    },
+    {
+     "id": "ji1JYA85RSg",
+     "title": "Teresa Teng - Tian Mi Mi (Lyrics Translation + Pinyin)  邓丽君 - 甜蜜蜜【中英文歌词】",
+     "author": "ChEnMusic",
+     "views": 96892
+    }
+   ],
+   "alias": [
+    "甜蜜蜜",
+    "Tian Mi Mi",
+    "Sweet Honey"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:TeresaTengVEVO"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:aeEmGvm7kDk",
+  "source_url": "https://www.youtube.com/watch?v=aeEmGvm7kDk",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "6139d1fd0de9008ccc9f3a33fc37919730d6bb168a7f18bc1900504be82d775e",
+  "payload": {
+   "title": "터키 행진곡(Turkish March)",
+   "artist": "볼프강 아마데우스 모차르트(Wolfgang Amadeus Mozart)",
+   "category": "classic",
+   "country": null,
+   "video_id": "aeEmGvm7kDk",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "HMjQygwPI1c",
+     "title": "Turkish March Mozart - Rondo Alla Turca",
+     "author": "Alex Tar",
+     "views": 47438211
+    },
+    {
+     "id": "quxTnEEETbo",
+     "title": "Rondo Alla Turca- Mozart",
+     "author": "AllClassicalMusic",
+     "views": 22129150
+    },
+    {
+     "id": "qsoBpBuhb5o",
+     "title": "Mozart – Turkish March (Rondo Alla Turca)",
+     "author": "Kassia",
+     "views": 18875425
+    },
+    {
+     "id": "Cy10pGVmc20",
+     "title": "Amadeus • Rondo Alla Turca • Wolfgang Amadeus Mozart",
+     "author": "HD Film Tributes",
+     "views": 14597805
+    },
+    {
+     "id": "MscO89GFPck",
+     "title": "터키 행진곡(Turkish March - Rondo alla Turca K331) - 모차르트(Mozart) | 피아노",
+     "author": "PianiCast",
+     "views": 7565794
+    },
+    {
+     "id": "5KSpva4vZtg",
+     "title": "[Yuri Simonov] Mozart: Turkish March (Rondò alla turca) / Orchestral arr. / 2014 rec.【トルコ行進曲】",
+     "author": "Vonaroir",
+     "views": 7128305
+    },
+    {
+     "id": "A_THdzBnHy0",
+     "title": "Mozart - Rondo Alla Turca (Marnie Laird, piano)",
+     "author": "Brooklyn Duo",
+     "views": 7047826
+    },
+    {
+     "id": "VyXLeA7I5Oc",
+     "title": "Rondo Alla Turca, from Sonata Kv 331",
+     "author": "Wolfgang Amadeus Mozart - Topic",
+     "views": 3672276
+    },
+    {
+     "id": "0HhBr0t4VJ0",
+     "title": "Lang Lang performs \"Rondo alla turca\" from Mozart's Piano Sonata No 11",
+     "author": "medici.tv",
+     "views": 3520243
+    },
+    {
+     "id": "LfxXE9M3m-I",
+     "title": "세계 탑 피아니스트의 한국 팬들을 위한 극악난이도 터키행진곡 연주feat 역대급 반응(W.A.Mozart/ A.Volodos, Turkish March)",
+     "author": "또모TOWMOO",
+     "views": 3359402
+    }
+   ],
+   "alias": [
+    "Rondo alla Turca",
+    "Turkish March"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:Rousseau"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:opuDZYJuAz0",
+  "source_url": "https://www.youtube.com/watch?v=opuDZYJuAz0",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "335c57a40f994ef3dd01b51a68aa33283bf944af00f709ef51839f4776bcc49c",
+  "payload": {
+   "title": "하우 워즈 아이 서포즈드 투 노(How Was I Supposed to Know)",
+   "artist": "자니아 모네(Xania Monet)",
+   "category": "ai",
+   "country": "US",
+   "video_id": "opuDZYJuAz0",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "mUQCcfcpTek",
+     "title": "Xania Monet - How Was I supposed to Know? (Official Music Video)",
+     "author": "Xania Monet",
+     "views": 3905979
+    },
+    {
+     "id": "HE4nC1MPxN0",
+     "title": "Xania Monet - How Was I Supposed To Know (Lyrics)",
+     "author": "Teardrop",
+     "views": 1614703
+    },
+    {
+     "id": "0BiwvzFarp0",
+     "title": "Xania Monet – How Was I Supposed to Know Lyrics",
+     "author": "butterfly lyrics music",
+     "views": 559583
+    },
+    {
+     "id": "jAhQq5xaZWQ",
+     "title": "How Was I supposed to Know",
+     "author": "Xania Monet - Topic",
+     "views": 517844
+    },
+    {
+     "id": "bIQ6p5FblcE",
+     "title": "Xania Monet – How Was I Supposed To Know (Music Video)",
+     "author": "Urban Afrobeats",
+     "views": 277669
+    },
+    {
+     "id": "-Hi1y7RllII",
+     "title": "Comment aurais-je pu savoir – Version française de “How Was I Supposed to Know” (Xania Monet) | MWV",
+     "author": "Music World Version - MWV",
+     "views": 15144
+    },
+    {
+     "id": "Dy8JqMmLgLA",
+     "title": "Xania Monet - How Was I Supposed To Know (Lyrics)",
+     "author": "KLK Melodies",
+     "views": 8740
+    },
+    {
+     "id": "XAU0r_Oz5YM",
+     "title": "Xania Monet - How Was I  Supposed To Know (Lyrics)",
+     "author": "Top Hits USA",
+     "views": 302
+    },
+    {
+     "id": "Ngupzu0Q7bs",
+     "title": "How Was I Supposed to Know",
+     "author": "Xania Monet",
+     "views": 230
+    },
+    {
+     "id": "4YfcCOnLk9E",
+     "title": "Xania Monet – How Was I Supposed To Know | Emotional R&B Ballad 2026",
+     "author": "Pure Echo",
+     "views": 18
+    }
+   ],
+   "alias": [
+    "How Was I Supposed to Know?"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:Xania Monet"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:OU71XDWYeIk",
+  "source_url": "https://www.youtube.com/watch?v=OU71XDWYeIk",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "a9d0cd7ec0dc28254f100648b4fb2dd475e958bc38dcdae44174f77813b1add9",
+  "payload": {
+   "title": "워크 마이 워크(Walk My Walk)",
+   "artist": "브레이킹 러스트(Breaking Rust)",
+   "category": "ai",
+   "country": "US",
+   "video_id": "OU71XDWYeIk",
+   "video_source": "감상용",
+   "ky": null,
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "6Sb1Nvi7oQs",
+     "title": "Breaking Rust - Walk My Walk (Visualizer)",
+     "author": "Breaking Rust",
+     "views": 857041
+    },
+    {
+     "id": "tx3OirkhX0g",
+     "title": "Breaking Rust - Walk My Walk ( Official Lyric Video )",
+     "author": "Breaking Rust",
+     "views": 750701
+    },
+    {
+     "id": "UwKmDH83qo0",
+     "title": "Breaking Rust - Walk My Walk ( Official Audio )",
+     "author": "Breaking Rust",
+     "views": 716027
+    },
+    {
+     "id": "FmnfixpA9Cs",
+     "title": "Walk My Walk (Official Music Video) by Breaking Rust",
+     "author": "FCGStudio",
+     "views": 446935
+    },
+    {
+     "id": "k4qgdpiDH5M",
+     "title": "Breaking Rust - Walk My Walk ( Lyric Video Extended Version )",
+     "author": "Breaking Rust",
+     "views": 129936
+    },
+    {
+     "id": "SYAltl1KpEA",
+     "title": "Breaking Rust - Walk My Walk (Lyrics)",
+     "author": "Rewind Vibes",
+     "views": 38857
+    },
+    {
+     "id": "cyukBiloc6A",
+     "title": "Breaking Rust - Walk My Walk (Lyrics)",
+     "author": "Country Waves",
+     "views": 7567
+    },
+    {
+     "id": "V9kO6jumqbo",
+     "title": "Walk My Walk (JayEazy1 Trap Rework) | Breaking Rust Flip | 76 BPM | A♯ Minor",
+     "author": "DJ JayEazy1",
+     "views": 239
+    },
+    {
+     "id": "pPtsjp0rdDw",
+     "title": "Walk My Walk Official Music Video by #BreakingRust",
+     "author": "EmoVerse",
+     "views": 67
+    },
+    {
+     "id": "axPPHdq3i00",
+     "title": "Breaking Rust Walk My Walk ( Official Audio)",
+     "author": "Breaking Rust",
+     "views": 64
+    }
+   ],
+   "alias": [
+    "Walk My Walk"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "video:감상용",
+   "author:BangersOnly"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:ukOJRq_4IL8",
+  "source_url": "https://www.youtube.com/watch?v=ukOJRq_4IL8",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "608d2368201a3328feb694f1eb3b1e4ba4248a7ff7661be0bf39f8bfb958c9cf",
+  "payload": {
+   "title": "그리운 금강산",
+   "artist": "가곡",
+   "category": "gagok",
+   "country": null,
+   "video_id": "ukOJRq_4IL8",
+   "video_source": "KY",
+   "ky": "ukOJRq_4IL8",
+   "kyv": null,
+   "tj": "jTLtd7E7EjE",
+   "alts": [
+    {
+     "id": "Z-qILf1w0Xg",
+     "title": "소피 고르델라제 - 그리운 금강산 [K가곡 슈퍼스타] | KBS 251007 방송",
+     "author": "에헤라 티비 : KBS LIFE",
+     "views": 1292438
+    },
+    {
+     "id": "xOa-b9NJYoY",
+     "title": "프란체스코 루치 - 그리운 금강산 [추석특집 K가곡 슈퍼스타] | KBS 260925 방송",
+     "author": "에헤라 티비 : KBS LIFE",
+     "views": 59728
+    },
+    {
+     "id": "IQ9kffDjr00",
+     "title": "2026 K-가곡 슈퍼스타 이탈리아에서 온 테너 프란체스코 루치 ‘그리운 금강산’🎵 KBS 260925 방송",
+     "author": "KBS 교양",
+     "views": 41102
+    },
+    {
+     "id": "ng6q4tpKEOo",
+     "title": "\"그리운 금강산\" 한국 가곡  최보윤",
+     "author": "BoYoon 가곡,찬송",
+     "views": 21364
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:yQ85ECduARU",
+  "source_url": "https://www.youtube.com/watch?v=yQ85ECduARU",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "7ad0d7248f70c11f3a117fe652c98ff81b4b9831038eeff32190d3d9bea568a8",
+  "payload": {
+   "title": "비목",
+   "artist": "가곡",
+   "category": "gagok",
+   "country": null,
+   "video_id": "yQ85ECduARU",
+   "video_source": "KY",
+   "ky": "yQ85ECduARU",
+   "kyv": null,
+   "tj": "MP1BvMrMslA",
+   "alts": [
+    {
+     "id": "3dfPf_SDOe4",
+     "title": "가곡 비목",
+     "author": "SNB TV  [SNB 영상_녹음실]",
+     "views": 31858
+    },
+    {
+     "id": "mo3nc6P087Y",
+     "title": "[2010] 비목 - 바리톤 유승공",
+     "author": "MBC씨앤아이가곡",
+     "views": 31796
+    },
+    {
+     "id": "oU_BnfUqR9U",
+     "title": "한국가곡 \"비목\" (한명희 시 / 장일남 곡) - Mezzo-Soprano 이지영",
+     "author": "이지영성악아카데미",
+     "views": 4871
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:rnPMCZsoo1c",
+  "source_url": "https://www.youtube.com/watch?v=rnPMCZsoo1c",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "f62bf0f4e60da30dc07ca48e17acd653440ba577f89487571d8ce83786ff6eff",
+  "payload": {
+   "title": "전선을 간다",
+   "artist": "군가",
+   "category": "military",
+   "country": null,
+   "video_id": "rnPMCZsoo1c",
+   "video_source": "KY",
+   "ky": "rnPMCZsoo1c",
+   "kyv": null,
+   "tj": null,
+   "alts": [
+    {
+     "id": "w_7cXt4LIS4",
+     "title": "South Korean Military Song - \"We Go To The Front\" (전선을 간다) [Uijeongbu Concert Choir]",
+     "author": "Rhee",
+     "views": 1088170
+    },
+    {
+     "id": "uYb0U4CwmxU",
+     "title": "군가 - 전선을 간다",
+     "author": "KTV 아카이브",
+     "views": 992992
+    },
+    {
+     "id": "FjPXUO6Jd90",
+     "title": "[제3회 국방부장관상 군가합창대회] 전선을 간다 - 육군 제21 보병사단 ★ 장려상 수상",
+     "author": "KFN",
+     "views": 494580
+    },
+    {
+     "id": "fDHlq4OMH78",
+     "title": "[군가] 전선을 간다",
+     "author": "조국과 민족을 위하여",
+     "views": 239690
+    },
+    {
+     "id": "bvnReHRMxe0",
+     "title": "군가 | 전선을 간다 (1981)",
+     "author": "밀리터리 시크릿 Military Secret ",
+     "views": 229388
+    },
+    {
+     "id": "jUvzBY5wHbk",
+     "title": "한국군가- 전선을 간다(To the Frontline)",
+     "author": "인간성기사",
+     "views": 160360
+    },
+    {
+     "id": "HH-WNNMbfTs",
+     "title": "[군가] 전선을 간다 (1981년)",
+     "author": "propus",
+     "views": 4751
+    },
+    {
+     "id": "hkKAtyLxOmo",
+     "title": "대한민국 군가 “전선을 간다“",
+     "author": "gg이야",
+     "views": 2792
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:xZxuHfizROE",
+  "source_url": "https://www.youtube.com/watch?v=xZxuHfizROE",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "97c38ba4c047fa67e6b10e983ac942a046fb2756bd5250b8dcacdbe373899624",
+  "payload": {
+   "title": "개구리 왕눈이",
+   "artist": "만화주제가",
+   "category": "kids",
+   "country": null,
+   "video_id": "xZxuHfizROE",
+   "video_source": "KY",
+   "ky": "xZxuHfizROE",
+   "kyv": null,
+   "tj": "1YrSYI-YhHw",
+   "alts": [
+    {
+     "id": "I8_oR53PTm4",
+     "title": "개구리왕눈이/추억의만화주제가",
+     "author": "노래하는해란swissshe",
+     "views": 45477
+    },
+    {
+     "id": "0XVBYMTRzUA",
+     "title": "{만화주제가} 정여진 - 개구리 왕눈이 (1982年) [작사:박준영 / 편곡:정민섭]",
+     "author": "거발한",
+     "views": 29654
+    },
+    {
+     "id": "hLqNlQa6qBA",
+     "title": "개구리 왕눈이 (TV 만화 주제가)",
+     "author": "Release - Topic",
+     "views": 574
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:ysdqgxNiUbc",
+  "source_url": "https://www.youtube.com/watch?v=ysdqgxNiUbc",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "c277fc8493a81fe7c9bf2c9d9f6578a65e3705308aed828fded2c164497d02db",
+  "payload": {
+   "title": "포켓몬스터",
+   "artist": "만화영화 주제가",
+   "category": "kids",
+   "country": null,
+   "video_id": "ysdqgxNiUbc",
+   "video_source": "KY",
+   "ky": "ysdqgxNiUbc",
+   "kyv": null,
+   "tj": "ZvDSchgODtc",
+   "alts": [],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:AWoiW4c0frE",
+  "source_url": "https://www.youtube.com/watch?v=AWoiW4c0frE",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "15e29cd5015d2ab61df0cfcfd772faf58392814d3ef1c32ecd0081b34c028cce",
+  "payload": {
+   "title": "프리텐더",
+   "artist": "오피셜히게단디즘(Pretender - Official髭男dism)",
+   "category": "foreign",
+   "country": "JP",
+   "video_id": "AWoiW4c0frE",
+   "video_source": "KY",
+   "ky": "AWoiW4c0frE",
+   "kyv": "AWoiW4c0frE",
+   "tj": null,
+   "alts": [
+    {
+     "id": "_f7lMW6Ck4I",
+     "title": "너의 운명의 사람은...💍 : 오피셜히게단디즘(Official髭男dism) - Pretender(프리텐더)　[가사/발음/번역/해석]",
+     "author": "화복화 [BokHwa / 花復花]",
+     "views": 2233447
+    },
+    {
+     "id": "OT1Sl3CSxzc",
+     "title": "너의 운명은 내가 아니야💔오피셜히게단디즘(Official髭男dism) - 프리텐더(Pretender)(ONLINE LIVE 2020) [가사/해석/발음]",
+     "author": "만물상 MUSIC J-POP",
+     "views": 1120099
+    }
+   ],
+   "alias": [
+    "Pretender"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:r25ZL9BYvIg",
+  "source_url": "https://www.youtube.com/watch?v=r25ZL9BYvIg",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "80d01ebbbb8e02db3506d60ebf9d0002353451d8e5683a1c079f2942758736a0",
+  "payload": {
+   "title": "러브홀릭",
+   "artist": "러브홀릭",
+   "category": "2000s",
+   "country": null,
+   "video_id": "r25ZL9BYvIg",
+   "video_source": "TJ",
+   "ky": null,
+   "kyv": null,
+   "tj": "r25ZL9BYvIg",
+   "alts": [
+    {
+     "id": "TtKL3G3vwUI",
+     "title": "Loveholics - If I have you only , 러브홀릭 - 그대만 있다면, For You 20060413",
+     "author": "MBCkpop",
+     "views": 975996
+    },
+    {
+     "id": "WgHhNmyzf0A",
+     "title": "음악캠프 - Loveholic - Loveholic, 러브홀릭 - 러브홀릭, Music Camp 20030426",
+     "author": "MBCkpop",
+     "views": 932855
+    },
+    {
+     "id": "PUnE7fOmlcU",
+     "title": "러브홀릭 - Loveholic [가사/Lyrics]",
+     "author": "웅키",
+     "views": 709944
+    },
+    {
+     "id": "meDRgBmiU2w",
+     "title": "러브홀릭(Loveholic)  러브홀릭(Loveholic) (가사 첨부)",
+     "author": "HANKOOK NORE",
+     "views": 607449
+    },
+    {
+     "id": "dJjfiMg1jpc",
+     "title": "러브홀릭 - 그대만 있다면 [가사/Lyrics]",
+     "author": "웅키",
+     "views": 303334
+    },
+    {
+     "id": "e32mC23RUPs",
+     "title": "[DJ티비씨] 러브홀릭 - Loveholic ♬ㅣ슈가맨ㅣJTBC 160329 방송",
+     "author": "DJ티비씨",
+     "views": 220255
+    },
+    {
+     "id": "Iy9jwX_MYdw",
+     "title": "음악캠프 - Loveholic - Loveholic, 러브홀릭 - 러브홀릭, Music Camp 20030517",
+     "author": "MBCkpop",
+     "views": 74551
+    },
+    {
+     "id": "-a7WW1I7yJ4",
+     "title": "Loveholic (러브홀릭 (Loveholic))",
+     "author": "Loveholic - Topic",
+     "views": 73922
+    },
+    {
+     "id": "YsF47dJ8VXM",
+     "title": "음악캠프 - Loveholic - Loveholic, 러브홀릭 - 러브홀릭, Music Camp 20030607",
+     "author": "MBCkpop",
+     "views": 60088
+    },
+    {
+     "id": "8gvP5LX7Cd4",
+     "title": "러브홀릭(LOVEHOLIC) - Loveholic [윤도현의 러브레터] | KBS 20030524 방송",
+     "author": "Again 가요톱10 : KBS KPOP Classic",
+     "views": 9106
+    }
+   ],
+   "alias": [
+    "Loveholic"
+   ]
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-TJ"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:ADA7XlkjTmY",
+  "source_url": "https://www.youtube.com/watch?v=ADA7XlkjTmY",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "bf49aaf613e42228c1e8012b5fa418ee1b27ff07295f9f928cc9b03632e5d9d8",
+  "payload": {
+   "title": "DUN DUN",
+   "artist": "에버글로우",
+   "category": "new",
+   "country": null,
+   "video_id": "ADA7XlkjTmY",
+   "video_source": "TJ",
+   "ky": null,
+   "kyv": null,
+   "tj": "ADA7XlkjTmY",
+   "alts": [
+    {
+     "id": "NoYKBAajoyo",
+     "title": "EVERGLOW (에버글로우) - DUN DUN MV",
+     "author": "STONE MUSIC",
+     "views": 312625009
+    },
+    {
+     "id": "3oRu_QfZplo",
+     "title": "EVERGLOW(에버글로우) - DUN DUN MV Choreography",
+     "author": "STONE MUSIC",
+     "views": 19558894
+    },
+    {
+     "id": "mi6ktNpIYGw",
+     "title": "[BE ORIGINAL] EVERGLOW(에버글로우) 'DUN DUN' (4K)",
+     "author": "STUDIO CHOOM [스튜디오 춤]",
+     "views": 16387731
+    },
+    {
+     "id": "ldS-joXIN6M",
+     "title": "Dun Dun - 에버글로우(everglow) [뮤직뱅크/Music Bank] 20200207",
+     "author": "KBS Kpop",
+     "views": 1108249
+    },
+    {
+     "id": "zV80zwUyflI",
+     "title": "EVERGLOW (에버글로우) - DUN DUN [Music Bank / 2020.02.21]",
+     "author": "KBS WORLD TV",
+     "views": 400437
+    },
+    {
+     "id": "pXo2p7AX0-U",
+     "title": "EVERGLOW (에버글로우) - DUN DUN (Audio)",
+     "author": "Rubik Music",
+     "views": 28517
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-TJ"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:cBZQ6XdUTZs",
+  "source_url": "https://www.youtube.com/watch?v=cBZQ6XdUTZs",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "c27fb2bc0db81d3381c10c45196a4a8fcdfabd006ec3c7b58e9162940ab14278",
+  "payload": {
+   "title": "1st",
+   "artist": "버즈",
+   "category": "2000s",
+   "country": null,
+   "video_id": "cBZQ6XdUTZs",
+   "video_source": "KY",
+   "ky": "cBZQ6XdUTZs",
+   "kyv": "eUSy_l2nIYk",
+   "tj": "Wutg7s29V8U",
+   "alts": [
+    {
+     "id": "DnzGtCVVSak",
+     "title": "[Lyric Video] 버즈 (Buzz) - 1st",
+     "author": "VOSTOK_MUSIC / 보스토크뮤직",
+     "views": 487408
+    },
+    {
+     "id": "qQ0-raNphQY",
+     "title": "버즈   1st",
+     "author": "lia L",
+     "views": 460910
+    },
+    {
+     "id": "Dt-FHKOi3kc",
+     "title": "버즈(Buzz)-1st / 2004 서머페스티벌-YOUNG 콘서트",
+     "author": "울산MBC_뮤직",
+     "views": 271582
+    },
+    {
+     "id": "XXrzm2a0Zc0",
+     "title": "2005.03.03 엠카컴백 버즈 - 1st, 겁쟁이",
+     "author": "ᄃᄂᄎᄎ",
+     "views": 158398
+    },
+    {
+     "id": "wvQ7yLJ383M",
+     "title": "[직캠] 민경훈 리즈시절 가창력! 버즈 - 1st 라이브!",
+     "author": "쌈자티비",
+     "views": 156599
+    },
+    {
+     "id": "xzjUta38zX4",
+     "title": "버즈(Buzz) - 1st ㅣ Lyrics / 가사",
+     "author": "볼트",
+     "views": 88949
+    },
+    {
+     "id": "NI8ywERIZWY",
+     "title": "040530 1집 때 부른 버즈 1st",
+     "author": "더뷰",
+     "views": 62626
+    },
+    {
+     "id": "GRugkgNfTKo",
+     "title": "버즈 - 1ST [가사/Lyrics]",
+     "author": "웅키",
+     "views": 47505
+    },
+    {
+     "id": "XaQxWCa-n58",
+     "title": "버즈(buzz)   1st",
+     "author": "HANKOOK NORE",
+     "views": 44797
+    },
+    {
+     "id": "-rMwD2Z_kqI",
+     "title": "190216 버즈 BUZZ (민경훈) 1st 하이원스타콘서트",
+     "author": "쌈자꽃길만걷자",
+     "views": 26428
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:e4KkxF86Beo",
+  "source_url": "https://www.youtube.com/watch?v=e4KkxF86Beo",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "dce479c2a166063ec7477e29c5cd31df1a59b79d376a992d7a56e465b27bc4eb",
+  "payload": {
+   "title": "Wanna Be",
+   "artist": "워너원",
+   "category": "new",
+   "country": null,
+   "video_id": "e4KkxF86Beo",
+   "video_source": "KY",
+   "ky": "e4KkxF86Beo",
+   "kyv": null,
+   "tj": "DvdPFvk9XoI",
+   "alts": [
+    {
+     "id": "QnQoGiaSn0Q",
+     "title": "[Show Champion] 워너원 - 워너비 (Wanna One - Wanna Be) l EP.243(EN/JP/TW)",
+     "author": "ALL THE K-POP",
+     "views": 14720407
+    },
+    {
+     "id": "DiCnvgH6fz4",
+     "title": "Wanna One (워너원) - Wanna Be (My Baby) MV (Live Ver.)",
+     "author": "STONE MUSIC",
+     "views": 8646531
+    },
+    {
+     "id": "Q48cj4v9nkw",
+     "title": "Wanna One (워너원) - Wanna Be (My Baby) MV",
+     "author": "isbluedevil",
+     "views": 1841198
+    },
+    {
+     "id": "sObb10BhFRQ",
+     "title": "【TVPP】WannaOne - 'Wanna Be', 워너원 - 워너비@MBC Gayo Daejejeon 2017",
+     "author": "TV-People",
+     "views": 1411755
+    },
+    {
+     "id": "3auVGiYvxQA",
+     "title": "[BugsTV] Wanna One(워너원) - Wanna Be (My Baby)",
+     "author": "SUPER SOUND Bugs!",
+     "views": 1405351
+    },
+    {
+     "id": "9b6Pci0iaNk",
+     "title": "Wanna One - Wanna Be, 워너원 - Wanna Be @2017 MBC Music Festival",
+     "author": "MBCkpop",
+     "views": 763367
+    },
+    {
+     "id": "pjvabxA54iI",
+     "title": "[덕질캡쳐용♥CLEAN ver.] 워너원 - 워너비 (Wanna One - Wanna Be)",
+     "author": "ALL THE K-POP",
+     "views": 107850
+    },
+    {
+     "id": "FrrLI86E5gU",
+     "title": "WANNA ONE (워너원) : Wanna Be | WANNA ONE FINAL CONCERT : THEREFORE",
+     "author": "별밤 ⋆ * ⋆",
+     "views": 9940
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:gL9nA4FXPTE",
+  "source_url": "https://www.youtube.com/watch?v=gL9nA4FXPTE",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "06fcd8c539c750ed39410023d52dd491088a6ec58c7b485b55a1bc71a4a025ad",
+  "payload": {
+   "title": "듣고 있어?",
+   "artist": "스윙스",
+   "category": "new",
+   "country": null,
+   "video_id": "gL9nA4FXPTE",
+   "video_source": "KY",
+   "ky": "gL9nA4FXPTE",
+   "kyv": null,
+   "tj": "5v4DsSTewMA",
+   "alts": [
+    {
+     "id": "4F2OzXnPZrw",
+     "title": "스윙스(Swings) - 듣고 있어?",
+     "author": "yewtree0827",
+     "views": 3943713
+    },
+    {
+     "id": "guj-9SrivtM",
+     "title": "[Lyrics Video] Swings(스윙스) - Are You Listening?(듣고 있어?)",
+     "author": "SUPER SOUND Bugs!",
+     "views": 423669
+    },
+    {
+     "id": "ab9BgjQcaE8",
+     "title": "[라스 미방분] '듣고 있어?' 스윙스의 진지한 라이브~! 20140716",
+     "author": "MBCentertainment",
+     "views": 366444
+    },
+    {
+     "id": "vUb8aLersuI",
+     "title": "EBS 스페이스 공감 - 987회 스윙스(Swings) - 듣고 있어?",
+     "author": "EBSCulture (EBS 교양)",
+     "views": 298840
+    },
+    {
+     "id": "3NOTPetEiaE",
+     "title": "듣고 있어? 2024 - 스윙스 [더 시즌즈-이효리의 레드카펫] | KBS 240308 방송",
+     "author": "KBS Kpop",
+     "views": 273866
+    },
+    {
+     "id": "cGFozEB3uPM",
+     "title": "스윙스 Swings – 듣고 있어? (Are You Listening?) LIVE [DF Mixtape Vol.2 Swings]",
+     "author": "df 디에프",
+     "views": 123465
+    },
+    {
+     "id": "63d8AeogoME",
+     "title": "듣고있어 부르면서 울먹이는 스윙스",
+     "author": "호두우유",
+     "views": 45820
+    },
+    {
+     "id": "Bi2T7lUtxL4",
+     "title": "160909 스윙스 - 듣고있어 (with 한요한)",
+     "author": "DAAAYOMI (다영)",
+     "views": 15902
+    },
+    {
+     "id": "nBplIwSD7M4",
+     "title": "스윙스 - 듣고 있어? [가사/Lyrics] | WOOTTA",
+     "author": "WOOTTA 우타",
+     "views": 8967
+    },
+    {
+     "id": "zCx8fMs0dXA",
+     "title": "📮그땐 몰랐지만 난 너의 중독자야, 스윙스 - 듣고 있어? [가사]",
+     "author": "블루 클라우드 : BLUE CLOUD",
+     "views": 184
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:s0TFaDsi2N0",
+  "source_url": "https://www.youtube.com/watch?v=s0TFaDsi2N0",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "072d02a065c37301f17577f38016daf61c3d7b9e43abdbdf35ded518daa75873",
+  "payload": {
+   "title": "오렌지 나무",
+   "artist": "송민재,이영지",
+   "category": "new",
+   "country": null,
+   "video_id": "s0TFaDsi2N0",
+   "video_source": "KY",
+   "ky": "s0TFaDsi2N0",
+   "kyv": null,
+   "tj": "7cJwjRffJec",
+   "alts": [
+    {
+     "id": "ywjwzhBNg4g",
+     "title": "schoolrapper 3 [5회] 송민재&이영지 - 오렌지 나무 @1차팀대항전 190322 EP.5",
+     "author": "Mnet TV",
+     "views": 1421577
+    },
+    {
+     "id": "YhqiyiXgX24",
+     "title": "송민재 / 이영지 - 오렌지나무 (Prod.CODEKUNST) 가사",
+     "author": "향유.",
+     "views": 192022
+    },
+    {
+     "id": "gYDGrpCrfIc",
+     "title": "[노래워치] 고등래퍼3 '송민재, 이영지 - 오렌지 나무' 불러봤습니다. [핫도규]",
+     "author": "도규",
+     "views": 82984
+    },
+    {
+     "id": "fvURpki6Gq4",
+     "title": "송민재 x 이영지 - 오렌지 나무",
+     "author": "박선희",
+     "views": 42044
+    },
+    {
+     "id": "MLHjKA-qJRc",
+     "title": "고등래퍼3 이영지 송민재 나의 라임오렌지나무",
+     "author": "오지는힙합동영상모음",
+     "views": 9652
+    },
+    {
+     "id": "ZStKQm5x75k",
+     "title": "190413 이영지 - 오렌지 나무 @아디다스 오리지널스 DAY&NIGHT",
+     "author": "hyobibi",
+     "views": 5868
+    },
+    {
+     "id": "R8JoVa_nIX0",
+     "title": "오렌지 나무 - 송민재(PLUMA),이영지(Prod. CODE KUNST)",
+     "author": "내가 보려고 만들었다",
+     "views": 2533
+    },
+    {
+     "id": "WkX3hTpXNvE",
+     "title": "이영지 - 오렌지 나무 @ BLACK MUSIC FESTIVAL 2019",
+     "author": "언컴 uCm",
+     "views": 1562
+    },
+    {
+     "id": "LupAdIKJNC8",
+     "title": "[LIVE] 이영지 - 오렌지나무",
+     "author": "비스킷 사운드",
+     "views": 1463
+    },
+    {
+     "id": "h1Rea3GLEB0",
+     "title": "이영지, 송민재 - 오렌지 나무",
+     "author": "최원재",
+     "views": 120
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:5eHo_238n94",
+  "source_url": "https://www.youtube.com/watch?v=5eHo_238n94",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T01:56:09+09:00",
+  "source_hash": "41c05ce228f9cd3bcf93105b2d298bdb9a08520f0b2dc849862bc8abadae7625",
+  "payload": {
+   "title": "성인식",
+   "artist": "박지윤",
+   "category": "2000s",
+   "country": null,
+   "video_id": "5eHo_238n94",
+   "video_source": "KY",
+   "ky": "5eHo_238n94",
+   "kyv": "1P9qkCnU-DU",
+   "tj": "ndDi8kjRhmo",
+   "alts": [
+    {
+     "id": "u24DrvcccdI",
+     "title": "Park Ji-yoon - coming of age ceremony, 박지윤 - 성인식, Music Camp 20000930",
+     "author": "MBCkpop",
+     "views": 6879770
+    },
+    {
+     "id": "rxACmv63guE",
+     "title": "[HOT] 라디오스타 - 박지윤, \"성인식이 그렇게 야한 노래인 줄 이제야 알았다\" 20131023",
+     "author": "MBCentertainment",
+     "views": 1434798
+    },
+    {
+     "id": "Ceb499goxCM",
+     "title": "MV | 박지윤(Park Ji-yoon) - 성인식(coming of age ceremony)",
+     "author": "DanalEntertainment",
+     "views": 1267022
+    },
+    {
+     "id": "3s4Yr0meg8w",
+     "title": "박지윤 - 성인식",
+     "author": "DanalEntertainment",
+     "views": 1036456
+    },
+    {
+     "id": "19F03O4-IpI",
+     "title": "Park Ji Yoon 박지윤 - 성인식 (Adult Ceremony)  (Lyrics Eng/Rom/Han/가사)",
+     "author": "kiyo woon",
+     "views": 660356
+    },
+    {
+     "id": "L0dTg4-snmY",
+     "title": "[방송원본] 박지윤 - 성인식(Coming of age ceremony) by 플레이버튼",
+     "author": "901K",
+     "views": 366055
+    },
+    {
+     "id": "k7YKu3RuhbA",
+     "title": "Park Ji Yoon(박지윤) - Coming of age ceremony(성인식) Mega Concert",
+     "author": "jungsw37",
+     "views": 345461
+    },
+    {
+     "id": "SKJRgdIY5mU",
+     "title": "박진영 - 성인식 (원곡 : 박지윤) [1R 정체 공개] [싱크로유] | KBS 241111 방송",
+     "author": "KBS 해피투게더",
+     "views": 123851
+    },
+    {
+     "id": "GYIPxBN4foo",
+     "title": "Park Ji-yoon - coming of age ceremony, 박지윤 - 성인식, Music Camp 20001007",
+     "author": "MBCkpop",
+     "views": 76784
+    },
+    {
+     "id": "3O8ySBhetmM",
+     "title": "Park Ji-yoon - coming of age ceremony, 박지윤 - 성인식, Music Camp 20000819",
+     "author": "MBCkpop",
+     "views": 68595
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ },
+ {
+  "bot_id": "map2-karaoke",
+  "dataset": "karaoke_songs",
+  "batch_id": "karaoke_songs_20261213",
+  "source_id": "youtube:Iy4hd4XvamU",
+  "source_url": "https://www.youtube.com/watch?v=Iy4hd4XvamU",
+  "source_published_at": null,
+  "observed_at": "2026-12-13T02:02:13+09:00",
+  "source_hash": "39bff6dfca4bf02aa0419f6ad22223f15662bd3bf6c2bfc206434151d9f51097",
+  "payload": {
+   "title": "엄마의 노래",
+   "artist": "금잔디",
+   "category": "trot",
+   "country": null,
+   "video_id": "Iy4hd4XvamU",
+   "video_source": "KY",
+   "ky": "Iy4hd4XvamU",
+   "kyv": "Iy4hd4XvamU",
+   "tj": "x4N9NqiO5Ns",
+   "alts": [
+    {
+     "id": "-QWG13kA0ZY",
+     "title": "금잔디 - 엄마의 노래 / [더 트로트]",
+     "author": "안녕!MBC충북",
+     "views": 1387002
+    },
+    {
+     "id": "Z59CIvye5fo",
+     "title": "[가사영상] 금잔디 - 엄마의 노래",
+     "author": "오늘은 트로트!",
+     "views": 27424
+    },
+    {
+     "id": "PSF_8jQQlUo",
+     "title": "#장구의신 #박서진 #엄마의노래[금잔디]",
+     "author": "수호천사짱 이갑필",
+     "views": 17441
+    },
+    {
+     "id": "wiChNEwnuS0",
+     "title": "금잔디, 엄마의 노래 | THE 트롯SHOW 220815",
+     "author": "THE 트롯 보라고",
+     "views": 15804
+    },
+    {
+     "id": "BEnguy5buHc",
+     "title": "금잔디  엄마의 노래",
+     "author": "리치맨",
+     "views": 2499
+    },
+    {
+     "id": "2shCSSKFEsM",
+     "title": "금잔디 [엄마의 노래] 4K 라이브 직캠",
+     "author": "너병장 채널",
+     "views": 1525
+    },
+    {
+     "id": "lEVQsUN5aMI",
+     "title": "금잔디~엄마의 노래(가사포함)",
+     "author": "CCH노래영상제작실",
+     "views": 1115
+    }
+   ],
+   "alias": []
+  },
+  "evidence_refs": [
+   "oembed:200",
+   "channel:official-KY"
+  ]
+ }
+]

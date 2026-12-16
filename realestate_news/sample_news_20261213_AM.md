@@ -1,0 +1,314 @@
+# 부동산 업체 뉴스 (AM) — 2026-12-13
+
+> 공개 검수용으로 기자 이메일 주소는 `<redacted>` 로 가렸다. 이름·언론사·기사 주소는 수집 결과 확인을 위해 그대로 두었다.
+
+- 시작 2026-12-13 02:42:11 KST / 끝 2026-12-13 03:00:50 KST / 총 1119.4초 (검색 범위 최근 48시간)
+- 단계별 초: 준비 0.0, 업체검색(10개) 18.82, 사기주제검색(6개) 10.71, 분류·위험어 0.02, 원문주소·기자·중복·DB(175건) 1089.85, 저장·CSV 0.01
+- 업체 10곳 검색, 요청 16회(실패 0), 후보 175건 → 새 대표 기사 140건, 중복 35건, 위험어·사기 주제 41건
+- 기자 확인율 73.1% (128/175)
+
+## ⚠ 위험어 포함 기사 (41건)
+
+- ['105억 전세사기' 이승기 "재산? 나도 시련 있고 근심 있다" 의미심장[스타이슈]](https://www.starnewskorea.com/star/2026/12/12/2026121220024482892) — 스타뉴스 · 윤상근 · 12-12 20:09
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [[수다] 드메템 전세사기 입갤ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ](https://www.inven.co.kr/board/maple/5974/7517826) — 인벤 · 미국 · 12-12 17:06
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인](https://www.sijung.co.kr/news/articleView.html?idxno=443425) — 시정일보 · 강수만 <redacted> · 12-12 16:19
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [하남 오피스텔 전세사기 피해… 강성삼 경기도의원, GH 부실 대응 책임 추궁](https://www.dongbangilbo.co.kr/news/articleView.html?idxno=117765) — 동방일보 · 장은기 <redacted> · 12-12 15:57
+  - 대상: 주제: 전세사기 · 위험어: 사기, 부실
+- [“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축](https://www.yonginilbo.com/news/article.html?no=112152) — 용인신문 · 박기현 <redacted> · 12-12 14:23
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [[단독] 박세미, 전세사기 피해금으로 시작한 나눔… 유기견과 함께한 3년 (인터뷰)](https://www.hankookilbo.com/news/article/A2026121116390005488) — 한국일보 · 조혜진 · 12-12 10:27
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [강성삼 의원, “믿었던 공기업 GH마저 전세사기 피해… 신혼부부의 눈물에도 사장의 해명도 사과도 없어”](http://www.yitoday.com/news/articleView.html?idxno=584443) — 경기시사투데이 · 기자 미확인 · 12-12 08:56
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [전세사기 피해자 472건 추가 인정…누적 4만2511건](https://www.enewstoday.kr/news/articleView.html?idxno=21144) — 데일리 이코노미 · 김현우 <redacted> · 12-12 07:07
+  - 대상: 주제: 전세사기 · 위험어: 사기, 피해자
+- ["월세 50만원 냈다면 102만원"…무주택 직장인 연말정산 꿀팁](https://www.news1.kr/realestate/general/6384320) — 뉴스1 · 오현주 · 12-12 07:05
+  - 대상: 주제: 기획부동산 · 위험어: 사기 주제
+- [대전 동구, 고3 학생 870여 명 대상 전세사기 예방교육](https://www.timenews.co.kr/article/1789854) — 타임뉴스 · 홍대인 <redacted> · 12-11 23:29
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [전세사기피해자등 472건 추가 결정](https://www.hkbs.co.kr/news/articleView.html?idxno=840934) — 환경일보 · 박예진 · 12-11 20:34
+  - 대상: 주제: 전세사기 · 위험어: 사기, 피해자
+- [[위클리오늘] 용인 수지구, 전세사기 예방·토지거래 민원 해소에 민관 협력 강화](https://www.weeklytoday.com/news/articleView.html?idxno=805338) — 위클리오늘 · 김삼성 · 12-11 20:01
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [경기도의회 강성삼 의원, GH 전세사기 피해 지적…사장 해명·사과 촉구](https://www.webeconomy.co.kr/news/articleView.html?idxno=2413437) — 웹이코노미 · 김민주 · 12-11 19:26
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [대전 동구, 고3 수험생 대상 맞춤형 부동산 교육 실시](https://www.kotn.co.kr/news/articleView.html?idxno=120263) — OTN뉴스 · 김정숙 <redacted> · 12-11 18:38
+  - 대상: 주제: 전세사기 · 위험어: 사기 주제
+- [대전 동구, '전세사기 피해 예방 앞장'... 고3 870여 명 부동산 교육](https://www.newsworker.co.kr/news/articleViewAmp.html?idxno=519310) — 뉴스워커 · 김득영 · 12-11 18:06
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [진도군 청년들도 전세사기 예방교육 필요…첫 독립부터 주거 안전 지켜야](https://www.polinews.co.kr/news/articleView.html?idxno=750582) — 폴리뉴스 Polinews · 기자 미확인 · 12-11 17:54
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [[지방의회 돋보기] 강성삼 경기도의원 "GH마저 전세사기…사장은 해명도 사과도 없어"](https://www.newscenterkorea.com/news/articleView.html?idxno=3238) — https://www.newscenterkorea.com/ · 윤영은 <redacted> · 12-11 17:26
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [국세청, 알박기·골목길 쪼개기 탈세 84명 세무조사](http://www.todaysn.com/454679) — 뉴스팟 · 기자 미확인 · 12-11 15:46
+  - 대상: 주제: 기획부동산 · 위험어: 사기 주제
+- [전세사기 주택 공매 제도 개선…캠코, 감사원 '사전 컨설팅' 최우수상](https://www.shinailbo.co.kr/news/articleView.html?idxno=5094129) — 신아일보 · 서종규 · 12-11 15:38
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [동업 시절 받은 금원에 대해 사기 피소, 불송치 결정 성공 사례](https://www.lawtalk.co.kr/posts/226210) — 로톡 · 기자 미확인 · 12-11 15:23
+  - 대상: 주제: 부동산 사기 · 위험어: 사기
+- [국세청, 주택공급 가로막는 부동산 탈세 정조준…혐의자 세무조사 나선다](http://www.shinmoongo.net/183531) — 신문고뉴스 · 기자 미확인 · 12-11 15:22
+  - 대상: 주제: 기획부동산 · 위험어: 사기 주제
+- [은평 재개발 노린 ‘골목길 쪼개기’… 국세청, 지분 쪼개 판 기획부동산 정조준](https://www.epnews.net/news/articleView.html?idxno=42005) — 은평시민신문 · 박은미 <redacted> · 12-11 14:58
+  - 대상: 주제: 기획부동산 · 위험어: 사기 주제
+- [캠코, 전세사기 피해주택 공매 개선 공로 최우수상 수상](https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=513393) — 핀포인트뉴스 · 구동본 · 12-11 14:47
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [캠코, 감사원 사전컨설팅 콘테스트서 ‘최우수상’](https://www.busan.com/view/newsunicollvill/view.php?code=2026121114255149867) — 부산일보 · 부산닷컴 <redacted> · 12-11 14:26
+  - 대상: 주제: 전세사기 · 위험어: 사기 주제
+- [캠코, 전세사기 피해주택 공매 개선...'사전컨설팅 콘테스트' 최우수상](https://www.gukjenews.com/news/articleView.html?idxno=3779349) — 국제뉴스 · 김옥빈 · 12-11 14:06
+  - 대상: 주제: 전세사기 · 위험어: 사기
+  - 같은 기사 1건:
+    - [FETV](https://www.fetv.co.kr/news/articleView.html?idxno=315261) · 최윤석 · 캠코, 전세사기 피해주택 공매 개선…감사원 사전컨설팅 최우수상 (유사도 0.65)
+- [경북 전세사기 피해 835건… 성주 4건 모두 불인정](https://m.seongjuro.co.kr/view.php?idx=61580) — 성주신문 · 김지인 · 12-11 13:43
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [전세사기 피해자 보증금 3분의 1 지원, 최소보장제 정리](https://www.lawtalk.co.kr/posts/226088) — 로톡 · 기자 미확인 · 12-11 12:47
+  - 대상: 주제: 전세사기 · 위험어: 사기, 피해자
+- [국토부, 전세사기 의심 거래 88건 적발…피의심자 22명 수사의뢰](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CZkR2dzJENXFkNW1ZbnFCR2NfUnNwTWR6ZW9Pb1d0V1hrT2ZSV0hwWl9WVUVtN184QkVzMGI2bWtDMlFwbWhXYjk5UUs3Y2dra3dj?oc=5) — 유스연합 · 기자 미확인 · 12-11 12:26
+  - 대상: 주제: 전세사기 · 위험어: 사기, 수사, 적발
+- [부산 집값은 제자리, 전셋값은 32개월째 상승…전세가율 90% 넘는 아파트도 등장했다](https://www.patrontimes.co.kr/news/583131) — 패트론타임스 · 김가령 · 12-11 12:14
+  - 대상: 주제: 깡통전세 · 위험어: 사기 주제
+- [LH 인천본부, 전세사기 피해 지원·공사관리 기간제 8명 모집](https://www.job-post.co.kr/news/articleViewAmp.html?idxno=244595) — 잡포스트 · 전진홍 · 12-11 12:00
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [서현진, ’26억’ 깡통 전세 회수 길 열렸다…낙찰자 대금 지급 完→2년 갈등 마침표](https://tvreport.co.kr/entertainment/article/1097818/) — TV리포트 · 기자 미확인 · 12-11 11:46
+  - 대상: 주제: 깡통전세 · 위험어: 사기 주제
+- [캠코, 전세사기 피해주택 공매 개선 성과로 감사원 최우수상](https://www.g-enews.com/article/Economy/2026/12/202612111106593198ea13369bfa_1) — 글로벌이코노믹 · 이진성 <redacted> · 12-11 11:10
+  - 대상: 주제: 전세사기 · 위험어: 사기
+  - 같은 기사 2건:
+    - [중도일보](http://m.joongdo.co.kr/view.php?key=20261211010004013) · 기자 미확인 · 캠코, 전세사기 피해주택 공매 개선으로 감사원 최우수상 (유사도 0.80)
+    - [직썰](https://www.ziksir.com/news/articleView.html?idxno=156704) · 이연주 · 캠코, 전세사기 주택 공매 개선으로 감사원 최우수상 수상 (유사도 0.63)
+- [이천시, 고3 예비 사회초년생 대상 ‘찾아가는 전세사기 피해 예방 아카데미’ 운영](https://www.sisamagazine.co.kr/article/1000000001517) — 시사매거진 · 신홍주 · 12-11 11:03
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [전세사기 피해자 결정 임차인 75.88%가 2030 청년층…피해 보증금은 3억원 이하 97.7%](http://www.dailypop.kr/news/articleView.html?idxno=105592) — 데일리팝 · 기자 미확인 · 12-11 09:43
+  - 대상: 주제: 전세사기 · 위험어: 사기, 피해자
+- [LH, 전세사기 피해 회복 총력... 주택 매입 속도 [뉴스Q]](https://www.newsq.co.kr/news/articleView.html?idxno=501288) — www.newsq.co.kr · 김채완 <redacted> · 12-11 09:17
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [[12월 11.(금) 신문클리핑] 이병철 기자의 뉴스를 읽다](https://www.fairn.co.kr/news/articleView.html?idxno=73744) — 공정뉴스 · 이병철 · 12-11 08:10
+  - 대상: 주제: 깡통전세 · 위험어: 사기 주제
+- [용인특례시 수지구, 전세사기 막을 '민관 방패'…수지구청역서 안심 부동산 캠페인](http://www.ggtimes.co.kr/news/articleView.html?idxno=400245) — 경기타임스 e · 기자 미확인 · 12-11 07:18
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [이천시, 고3 학생 대상 '전세사기 피해 예방 교육 확대' 방침](http://www.gyeonggi1news.com/news/view.php?no=41860) — 경기1뉴스 · 기자 미확인 · 12-11 07:14
+  - 대상: 주제: 전세사기 · 위험어: 사기
+- [한지현, 무릎에 물 차 두 번째 시술까지…피나는 훈련에 '안타까움' [무쇠소녀단3][★밤Tview]](https://news.nate.com/view/20261211n02456) — 네이트 · 배정연 · 12-11 06:01
+  - 대상: 주제: 깡통전세 · 위험어: 사기 주제
+- [공정률 16%에서 멈춘 공사, 지체상금·선급금 반환 인정](https://www.lawtalk.co.kr/posts/225255) — 로톡 · 기자 미확인 · 12-11 02:53
+  - 대상: 주제: 분양사기 · 위험어: 사기 주제
+- [주식 카페에 허위 호재 글을 올렸는데 처벌되나요](https://www.lawtalk.co.kr/posts/225116) — 로톡 · 기자 미확인 · 12-11 02:52
+  - 대상: 주제: 기획부동산 · 위험어: 사기 주제
+
+## 분야별 업체 기사
+
+### 건설사·시공사
+- **삼성물산**
+  - [[오케이부쌤 부동산칼럼] 광주 신가동 재개발 삼성물산 참여…34평 분양가 7억 4800만 원 제안](https://www.koreaiin.com/news/999811) — 한국IT산업뉴스 · 손옥경 <redacted> · 12-12 19:00
+  - [삼성물산·가스공사, 멕시코 전력청과 LNG터미널 '수출 허브' 승부수](https://www.creditnews.kr/news/articleView.html?idxno=33697) — 한국신용신문 · 박헌석 <redacted> · 12-12 17:53
+  - [삼성물산, 광주 신가동 재개발·체코 원전 시공사 도전](https://news.jkn.co.kr/post/1160623) — 재경일보 · 기자 미확인 · 12-12 13:03
+  - [삼성물산 홈닉 협업사 25곳 돌파…대광건영도 도입](https://news.jkn.co.kr/post/1160113) — 재경일보 · 기자 미확인 · 12-12 10:35
+  - [삼성물산 주거 플랫폼 ‘홈닉’, 도입 건설사 1년 새 2배 늘어](https://vop.co.kr/A00001698017.html) — 민중의소리 · 기자 미확인 · 12-11 16:47
+  - [삼성물산, 광주 신가동 재개발 연내 수주 가능…누적 14.9조 달성 ‘눈앞’](https://news.mtn.co.kr/article/2026121116273970703) — MTN 머니투데이방송 · 윤하늘 · 12-11 16:32
+  - [삼성물산 홈닉, 2년 만에 25개 건설사에 도입](https://www.meconomynews.com/news/articleView.html?idxno=204709) — 시장경제신문 · 양병철 · 12-11 16:07
+    - 같은 기사 1건:
+      - [재경일보](https://news.jkn.co.kr/post/1160166) · 기자 미확인 · 삼성물산 홈닉, 2년 만에 25개 건설사 도입 (유사도 0.84)
+  - [주거 플랫폼 키우는 삼성물산···홈닉, 몸집 키웠지만 수익화는 숙제](https://news.google.com/rss/articles/CBMiakFVX3lxTE1QSWcxV0ZmdUdXRndHbWMwaEkyTDRTRVE4clhRb1JqUk1QemNZa29FRjNKajJLMVZTSFd5WUllb19SbFNpVjVFblF1TVlCTXhudTFsVWZvSTk1ekhqb3h2THVBTVFsTHJ0SlE?oc=5) — 뉴스웨이 · 기자 미확인 · 12-11 15:01
+  - [한수원의 체코 원전 '새판 짜기'…삼성물산·현대·대우건설 3파전 주목](https://www.asiatime.co.kr/article/20261211500094) — 아시아타임즈 · 옥한빈 · 12-11 14:55
+  - [건설사, 주거 플랫폼 ‘2라운드’...삼성물산 ‘개방형’ vs 현대·GS·대우 ‘특화형’](https://www.g-enews.com/article/Economy/2026/12/202612111142043080d6c92cbcc5_1) — 글로벌이코노믹 · 조태민 <redacted> · 12-11 13:38
+  - [최영재 삼성물산 사장, 광주 신가동 2조 입찰](https://www.ceojhn.com/news/articleView.html?idxno=11420) — CEO저널 · 최재혁 <redacted> · 12-11 09:54
+  - [삼성물산 홈닉, 협업 건설사 25곳으로 확대…주거 플랫폼 외연 확장](https://www.thepublic.kr/news/articleViewAmp.html?idxno=330884) — 더퍼블릭 · 유수진 · 12-11 09:41
+  - [SK증권 "지주사 재평가 국면…SK·삼성물산 최선호주"](https://www.news1.kr/finance/general-stock/6383410) — 뉴스1 · 서한샘 · 12-11 09:12
+  - [반도체 특수에 웃는 건설사…삼성물산·SK에코플랜트](https://www.datanews.co.kr/news/article.html?no=148093) — 데이터뉴스 · 성수아 <redacted> · 12-11 08:19
+  - [SK증권 “상속·증여 세법 개정에 지주사 주주환원 기대…삼성물산·SK 최선호”](http://www.popcornnews.net/news/articleViewAmp.html?idxno=143703) — 팝콘뉴스 · 기자 미확인 · 12-11 07:42
+  - [“상속세법 개정에 지주사 주주환원 확대 기대…SK·삼성물산 주목”](https://biz.chosun.com/stock/stock_general/2026/12/11/MX6SVTQNFFCYZKDTHRDXTSRDBM/) — Chosunbiz · 조선비즈 · 12-11 07:29
+  - [삼성물산, 30년 만에 광주行…공사비 2조원대](https://www.asiatoday.co.kr/kn/view.php?key=20261210010004103) — 아시아투데이 · 김다빈 <redacted> · 12-11 06:00
+- **한화 건설부문**
+  - [덕천포레나어린이집, 북구 덕천1동에 ‘희망2027나눔캠페인’ 성금 전달](http://mobile.busan.com/view/busan/view.php?code=2026121116005589182) — 부산일보 · 기자 미확인 · 12-11 16:02
+  - [삼성전자 온양캠퍼스 46조원 HBM 투자 본격화… ‘한화포레나 천안아산역’ 수혜 기대](https://www.dt.co.kr/article/12100144) — www.dt.co.kr · 강태영 · 12-11 10:06
+
+### 공공기관
+- **대전도시공사**
+  - [대전도시공사, 갑천생태호수공원서 환경정화 봉사활동](https://www.ccherald.kr/news/articleView.html?idxno=54540) — 충청헤럴드 · 기자 미확인 · 12-12 11:38
+    - 같은 기사 1건:
+      - [충남일보](http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926414) · 기자 미확인 · [포토] 대전도시공사, 갑천생태호수공원 환경정화 앞장 (유사도 0.64)
+  - [이효식 대전도시공사 사장 “안전 최우선”…현장 중심 안전경영 강화](https://www.ccmetro.co.kr/news/articleView.html?idxno=33574) — 충청메트로 · 최남일 <redacted> · 12-11 18:53
+  - [대전도시공사, 공공기관 혁신성과 경진대회 우수상](https://newsinnews.net/news/articleView.html?idxno=64821) — 뉴스인뉴스 · 정예원 · 12-11 16:47
+    - 같은 기사 1건:
+      - [아시아뉴스통신](https://m.anewsa.com/article_sub3.php?number=3227546&type=&mobile=) · 박희석 · 대전도시공사, ‘공공기관 혁신성과 경진대회’ 우수상 수상 (유사도 0.95)
+  - [대전도시공사, 안전보건 경영방침 선포](https://www.newspim.com/news/view/20261211000948) — 뉴스핌 · 오영균 · 12-11 16:31
+    - 같은 기사 1건:
+      - [타임뉴스](https://www.timenews.co.kr/article/1789518) · 홍대인 · 대전도시공사, 안전보건 경영방침 선포…현장 안전관리 강화 (유사도 0.68)
+  - [대전도시공사 'AI 안전비서' 공공기관 혁신성과 우수상 수상](https://www.wikitree.co.kr/articles/1182498) — 위키트리 · 김지연 <redacted> · 12-11 15:49
+    - 같은 기사 1건:
+      - [충남일보](http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926408) · 기자 미확인 · 대전도시공사, AI 안전비서로 공공기관 혁신성과 우수상 (유사도 0.84)
+  - [걸으며 쓰레기 줍고 자연을 지키고… 대전도시공사의 환경보호 실천](https://www.csnnews.co.kr/news/articleView.html?idxno=35029) — 충청시사신문 · 고일용 <redacted> · 12-11 14:43
+  - [대전도시공사 임직원 90여명, 갑천생태호수공원서 '플로깅 봉사'](https://www.gukjenews.com/news/articleView.html?idxno=3779113) — 국제뉴스 · 이규성 · 12-11 10:20
+    - 같은 기사 5건:
+      - [내외일보](https://www.naewoeilbo.com/news/articleView.html?idxno=2475069) · 김서준 · 대전도시공사, 임직원 90여 명 갑천생태호수공원서 플로깅 봉사활동 펼쳐 (유사도 0.87)
+      - [더팩트](https://news.tf.co.kr/read/releasecopy/2400043.htm) · 선치영 · 대전도시공사 임직원, 갑천생태호수공원서 플로깅 봉사 - 보도자료 | 기사 (유사도 0.64)
+      - [충청뉴스](https://www.ccnnews.co.kr/news/articleView.html?idxno=419352) · 김용우 · 대전도시공사 임직원, 갑천생태호수공원서 환경정화 ‘플로깅’ 봉사 (유사도 0.62)
+      - [타임뉴스](https://www.timenews.co.kr/article/1789634) · 홍대인 · 대전도시공사 임직원 90여 명, 갑천생태호수공원 환경정화 (유사도 0.67)
+      - [e-빠른뉴스](http://www.e-fastnews.com/news/articleView.html?idxno=34585) · 기자 미확인 · 대전도시공사 임직원, 갑천생태호수공원서 플로깅 봉사 (유사도 0.78)
+
+### 금융(주담대·PF)
+- **NH농협은행**
+  - [국립낙동강생물자원관, 농협은행 상주시지부 취약계층 겨울나기 물품 제공](https://www.hidomin.com/news/articleView.html?idxno=733443) — 경북도민일보 · 황경연 · 12-12 15:00
+  - [NH농협은행 여주시지부·산바다스포츠 등, 여주시인재육성장학회에 장학금 기탁](https://www.civilreporter.co.kr/news/articleView.html?idxno=550328) — 한국시민기자협회 뉴스포털1 · 이대성 · 12-12 13:58
+  - [NH농협은행 도봉지점, 창동어르신복지관에 '사랑의 쌀' 100포 전달](https://www.seoultopnews.kr/news/articleView.html?idxno=100535) — 톱뉴스 · 변진주 <redacted> · 12-12 08:09
+  - [농협은행, 내년 2월까지 해외송금 고객 514명 추첨해 경품 제공](https://www.bizwnews.com/news/articleView.html?idxno=154713) — 비즈월드 · 김수식 · 12-12 00:23
+  - [NH농협은행, 퇴직연금 ETF 당일매매 도입…156종 상품 연말까지 300종 확대](https://www.fn1966.com/news/articleView.html?idxno=44492) — 금융계 · 이승호 · 12-11 19:58
+  - [강태영 농협은행장, 수익성·기업금융 확대 성과···경영 안정, 연임 기대치↑](http://www.finomy.com/news/articleView.html?idxno=269578) — 현대경제신문 · 기자 미확인 · 12-11 17:05
+  - [NH농협은행, 퇴직연금 ETF 당일매매 도입…새 자금 정기예금·펀드 즉시 투자 가능](http://www.ftoday.co.kr/news/articleView.html?idxno=371859) — 파이낸셜투데이 · 기자 미확인 · 12-11 17:00
+  - [매도한 날 바로 매수…농협은행, 퇴직연금 ETF 매매서비스 강화](https://www.fnnews.com/news/202612111055135968) — 파이낸셜뉴스 · 김경태 · 12-11 16:56
+  - [NH농협은행 녹번지점, 응암2동 취약계층에 김치 300kg 전달](https://news.bbsi.co.kr/news/articleView.html?idxno=4124314) — BBS · 황민호 <redacted> · 12-11 16:40
+  - [[은행 풍향계] “오늘 팔고 오늘 산다”…농협은행, 퇴직연금 ETF 당일매매 지원 外](https://m.ekn.kr/view.php?key=20261211024102099) — 에너지경제신문 · 송두리 <redacted> · 12-11 16:22
+  - [[금융계 동향] 한화손해보험·NH농협은행·BNK경남은행](https://www.iminju.net/news/articleView.html?idxno=174011) — 민주신문 · 이한호 <redacted> · 12-11 15:59
+  - [김경제 NH농협은행 이천시지부 지부장, 영유아 사교육 인식개선 챌린지 동참](https://www.2000news.com/news/articleView.html?idxno=34843) — 이천설봉신문 · 시민 · 12-11 15:51
+  - [[더밸류 브리핑] 오늘의 은행 소식...NH농협은행·토스뱅크· 케이뱅크](https://www.thevaluenews.co.kr/news/204268) — 더밸류뉴스 · 김지원 · 12-11 15:43
+  - [농협은행도 합류…5대 은행 퇴직연금 ETF 당일 재투자](https://www.cstimes.com/news/articleView.html?idxno=731653) — 컨슈머타임스 · 김하은 <redacted> · 12-11 15:13
+    - 같은 기사 1건:
+      - [Daum](https://v.daum.net/v/xBy9MTYCeC) · 블로터 · 농협은행도 합류…5대 은행 퇴직연금 ETF '당일 갈아타기' 전면 확대 (유사도 0.62)
+  - [고령군, 농협은행 고령군지부서 이웃돕기 사랑의 성금 350만원 기탁받아](http://www.dkitnews.com/530360) — 다경뉴스 · 기자 미확인 · 12-11 14:44
+    - 같은 기사 1건:
+      - [농민신문](https://www.nongmin.com/article/20261211500242) · 최인석 · 농협은행 고령군지부, 이웃돕기 사랑의 성금 350만원 기탁 (유사도 0.79)
+  - [NH농협은행, 퇴직연금 ETF 당일매매 시행 … 상품 300종으로 확대 | 프린트 | BIZ 뉴데일리](https://biz.newdaily.co.kr/svc/article_print.html?no=2026121150182) — 뉴데일리 경제 · 윤세라 <redacted> · 12-11 14:38
+  - [NH농협은행·치재사회적협동조합·산바다스포츠 등 장학금 5510만 원 기탁](https://www.yeojujournal.com/news/articleView.html?idxno=11044) — 여주저널 · 양병모 · 12-11 14:25
+  - [NH농협은행 여주시지부, 20년째 인재 육성 ‘통 큰 나눔’… 누적 9억3천500만 원](https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043845) — 기호일보 · 안기주 · 12-11 14:08
+  - [농협은행도 퇴직연금 ETF 당일매매 도입…5대 은행 모두 가능](https://www.mt.co.kr/finance/2026/12/11/2026121111450325227) — 머니투데이 · 김도엽 · 12-11 13:57
+  - [NH농협은행, 퇴직연금 ETF 당일매매 도입…연말까지 300종 확대 By 알파경제 alphabiz](https://kr.investing.com/news/stock-market-news/article-2207194) — Investing.com 한국어 · 기자 미확인 · 12-11 13:44
+  - [농협은행·신한은행, 제천 겨울왕국 페스티벌 성공 개최에 힘 보태](https://www.timenews.co.kr/article/1788962) — 타임뉴스 · 김용환 <redacted> · 12-11 13:32
+  - [NH농협은행 김천드림밸리지점, 법무보호사업에 3000만원 지원](https://www.globalnewsagency.kr/news/articleView.html?idxno=510425) — 글로벌뉴스통신GNA · 이가령 · 12-11 13:12
+  - [농협은행·신한은행, 제천 겨울왕국 페스티벌 후원금 3000만원 전달](http://www.cbmakers.co.kr/news/articleViewAmp.html?idxno=32044) — 충북메이커스 · 기자 미확인 · 12-11 12:14
+  - [NH농협은행, 퇴직연금 ETF 매도 당일 재투자 가능…거래 편의성 강화](http://www.popcornnews.net/news/articleViewAmp.html?idxno=143781) — 팝콘뉴스 · 기자 미확인 · 12-11 11:21
+  - [‘증권사처럼 바로 거래’… 농협은행, 퇴직연금 ETF 당일매매 도입](https://www.kukinews.com/article/view/kuk202612110063) — 쿠키뉴스 · 김태은 <redacted> · 12-11 11:05
+  - [농협은행, 퇴직연금 ETF 당일 매매서비스 도입 … "시장 변화에 신속 대응"](https://www.efnews.co.kr/news/articleView.html?idxno=134700) — 파이낸셜신문 · 임영빈 · 12-11 10:53
+  - [[금융권 소식] KB국민은행ㆍ하나금융ㆍNH농협은행(12.11)](http://www.weeklytoday.com/news/articleView.html?idxno=805274) — 위클리오늘 · 기자 미확인 · 12-11 10:02
+  - [농협은행, 퇴직연금 ETF 매도 당일 재매수 가능…상품 300종으로](https://www.joongangenews.com/news/articleView.html?idxno=570491) — 중앙이코노미뉴스 · 정재혁 · 12-11 10:01
+  - [농협은행, 퇴직연금 ETF 당일매매 도입…상품 300종으로 확대](https://www.hankooki.com/news/articleView.html?idxno=350615) — 한국아이닷컴 · 손희연 <redacted> · 12-11 09:50
+    - 같은 기사 4건:
+      - [더팩트](https://news.tf.co.kr/read/economy/2399902.htm) · 황원영 · NH농협은행, 퇴직연금 ETF 당일매매 도입…상품 300종으로 확대 (유사도 0.93)
+      - [금융경제신문](http://www.fetimes.co.kr/news/articleViewAmp.html?idxno=129410) · 기자 미확인 · NH농협은행, 퇴직연금 ETF 당일 매매 도입…연말까지 상품 300종 확 (유사도 0.65)
+      - [뉴데일리 경제](https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150182.amp.html) · 윤세라 · NH농협은행, 퇴직연금 ETF 당일매매 시행 … 상품 300종으로 확대 (유사도 0.74)
+      - [비즈트리뷴](https://www.biztribune.co.kr/news/articleView.html?idxno=364208) · 노이서 · NH농협은행, 퇴직연금 ETF 당일 매매 도입… 연말 300종으로 확대 (유사도 0.74)
+  - [NH농협은행, 퇴직연금 ETF 당일매매 도입…팔고 바로 갈아탄다](https://www.ikoreadaily.co.kr/news/articleView.html?idxno=840839) — 코리아데일리 · 윤세은 · 12-11 09:46
+  - [NH농협은행, 퇴직연금 ETF 팔고 당일 재투자 가능](https://www.press9.kr/news/articleView.html?idxno=88187) — PRESS9 · 박수영 · 12-11 09:44
+  - [NH농협은행, 퇴직연금 ETF 당일매매 서비스 도입…라인업 연말까지 300종으로 확대](https://www.nextdaily.co.kr/news/articleView.html?idxno=255927) — 넥스트데일리 · 김준태 <redacted> · 12-11 09:32
+    - 같은 기사 1건:
+      - [전자신문](https://www.etnews.com/20261211000204) · 기자 미확인 · NH농협은행, 퇴직연금 ETF 당일 매매 서비스 도입…연말까지 300종  (유사도 0.76)
+  - [농협은행 퇴직연금 ETF, 팔고 당일 다른 ETF 살 수 있다](https://www.newsquest.co.kr/news/articleView.html?idxno=306925) — 뉴스퀘스트 · 심민현 · 12-11 09:29
+  - [퇴직연금 ETF 경쟁, 상품 넘어 거래 속도로...NH농협은행 당일 매매 도입](https://www.asiaa.co.kr/news/articleViewAmp.html?idxno=275573) — 아시아에이 · 김호성 · 12-11 09:29
+  - [[경제스냅] NH농협은행, 퇴직연금 ETF 당일 매매 서비스](https://www.koreancenter.or.kr/news/articleView.html?idxno=1452709) — 연합뉴스 한민족센터 · 기자 미확인 · 12-11 09:23
+    - 같은 기사 10건:
+      - [헤럴드경제](https://biz.heraldcorp.com/article/10966373) · 양대근 · NH농협은행, 퇴직연금 ETF 당일 매매서비스 도입…“신속한 연금 자산관 (유사도 0.61)
+      - [월요신문](https://www.wolyo.co.kr/news/articleView.html?idxno=321971) · 윤성균 · 자산관리 효율 높인다…NH농협은행, 퇴직연금 ETF 당일 매매 서비스 도 (유사도 0.63)
+      - [퍼블릭뉴스통신](https://www.ttlnews.com/news/articleView.html?idxno=3171583) · 양재필 · NH농협은행, 퇴직연금 ETF 당일 매매서비스 도입…매도 당일 재투자 가 (유사도 0.66)
+      - [ER 이코노믹리뷰](https://www.econovill.com/news/articleView.html?idxno=760461) · 김민지 · NH농협은행, 퇴직연금 ETF 당일매매 서비스 도입 (유사도 0.91)
+      - [매일일보](https://www.m-i.kr/news/articleView.html?idxno=2029843) · 김현태 · NH농협은행, ‘퇴직연금 ETF 당일 매매서비스’ (유사도 1.00)
+      - [코리아리포트](https://www.koreareport.co.kr/news/articleView.html?idxno=55818) · 이금미 · NH농협은행, 퇴직연금 ETF 당일매매 도입 (유사도 0.76)
+      - [https://www.catchnews.kr/](https://www.catchnews.kr/news/articleView.html?idxno=131595) · 김환배 · "증권사처럼 거래" NH농협은행, 퇴직연금 ETF 당일매매 서비스 도입 (유사도 0.68)
+      - [디지털데일리](https://www.ddaily.co.kr/page/view/2026121115051441687) · 이호연 · 농협은행, 퇴직연금 ETF 당일매매 도입 (유사도 0.67)
+      - [팍스경제TV](https://www.paxetv.com/news/articleView.html?idxno=289273) · 기자 미확인 · NH농협은행, 퇴직연금 ETF 당일매매 서비스 시작 (유사도 0.91)
+      - [아시아타임즈](https://www.asiatime.co.kr/article/20261211500338) · 정종진 · [은행 뉴스브리핑] 농협은행, 퇴직연금 ETF 당일 매매서비스 도입 (유사도 0.81)
+  - [NH농협은행, 퇴직연금 ETF 당일매매 도입...투자 편의성 강화](http://www.dailycnc.com/news/articleView.html?idxno=246079) — 소비자경제 · 기자 미확인 · 12-11 09:13
+    - 같은 기사 2건:
+      - [뉴스투데이](https://www.news2day.co.kr/article/20261211500022) · 기자 미확인 · NH농협은행, 퇴직연금 ETF 당일 매매 도입…연금 투자 편의성 강화 (유사도 0.89)
+      - [S저널](https://www.s-journal.co.kr/news/articleView.html?idxno=46237) · 김아현 · NH농협은행, 퇴직연금 ETF 당일매매 도입… 연금 자산관리 편의성 강화 (유사도 0.71)
+  - [NH농협은행, 퇴직연금 ETF 300종으로 확대…투자 선택권 넓힌다](https://www.ilyoweekly.co.kr/news/amp.php?ncode=1065622748205460) — 일요주간 · 김완재 · 12-11 08:58
+  - [농협은행 여주시지부, 인재육성 장학기금 5000만원 기탁](https://www.nongmin.com/article/20261210500509) — 농민신문 · 길다래 <redacted> · 12-11 08:57
+  - [퇴직연금 ETF 갈아타기 시차 없앴다…NH농협은행, 당일 매매서비스 전격 도입](https://www.thefairnews.co.kr/news/articleView.html?idxno=97303) — 더페어 · 최준규 · 12-11 08:53
+  - [NH농협은행, 퇴직연금 ETF 팔고 당일 다시 산다…연말까지 300종 확대](https://www.leadeconomy.co.kr/news/articleView.html?idxno=11878) — 리드경제 · 이석민 <redacted> · 12-11 08:52
+    - 같은 기사 1건:
+      - [이투데이](https://www.etoday.co.kr/news/view/2659754) · 연희진 · NH농협은행, 퇴직연금 ETF 팔고 당일 재투자 가능⋯연말까지 300종  (유사도 0.69)
+  - [“매도한 날 바로 다른 ETF 담는다”… NH농협은행, 퇴직연금 당일매매 가동](http://www.dailysmart.co.kr/news/articleView.html?idxno=133988) — 스마트경제 · 기자 미확인 · 12-11 08:42
+
+### 디벨로퍼·시행사
+- **제일건설**
+  - [중도금 전액 무이자 조건에 견본주택 북새통… 제일건설㈜ '제일풍경채 광주 포에듀' 관심집중](http://www.ikld.kr/news/articleView.html?idxno=345821) — 국토일보 · 기자 미확인 · 12-12 11:00
+  - [중도금 무이자·‘BIG 3 무상 혜택’… 제일건설 ‘제일풍경채 광주 포에듀’ 주목](https://www.asiae.co.kr/article/2026121109092446955) — 아시아경제 · 이상현 · 12-11 09:15
+
+### 리츠·자산운용
+- **마스턴투자운용**
+  - [TPG안젤로고든-마스턴, 10일 명동 ‘마이티빌딩’ 700억에 매각 완료 .. 펀드레이징에 긍정적 영향](https://seoulpi.io/article/00627980697148596224) — SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스 · 기자 미확인 · 12-11 07:50
+
+### 인테리어·자재
+- **KCC**
+  - [SK, KCC 87-81 제압하고 단독 3위 도약](https://news.jkn.co.kr/post/1160378) — 재경일보 · 기자 미확인 · 12-12 11:49
+  - [‘51.7%’ 코트 위 KCC 어시스트 절반 이상 책임지는 허훈, 줄어든 날엔 득점으로](https://jumpball.co.kr/news/newsview.php?ncode=1065544976294569) — 점프볼 · 잠실, 홍성한 · 12-12 08:07
+  - [워니 '더블더블' SK, KCC 잡고 '단독 3위'](https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250018.amp.html) — 뉴데일리 · 최용재 · 12-12 08:06
+  - [“I KILL KCC” 나가사키 유니폼 입은 최준용, 허웅 허훈의 친정팀 KCC에 선전포고 날렸다](https://www.mt.co.kr/sports/2026/12/12/202612112244778592O) — 머니투데이 · 서정환 · 12-12 07:44
+  - [SK, 신인 고찬유가 동점 깨고 톨렌티노가 3점포... KCC에 87-81 승리](https://www.stnsports.co.kr/news/articleView.html?idxno=326590) — STN SPORTS · 유승우 · 12-12 07:35
+  - [SK, KCC에 신승 단독 3위 점프…워니 통산 228호 더블-더블](https://www.seoul.co.kr/news/sport/basketball/2026/12/11/20261211500314) — 서울신문 · 박현진 · 12-11 22:36
+  - [워니 더블더블·톨렌티노 21점…SK, KCC 잡고 단독 3위로](https://www.yonhapnewstv.co.kr/news/AKR20261211223046CaY) — 연합뉴스TV · 강지수 <redacted> · 12-11 22:32
+  - ['3순위 신인' SK 고찬유, KCC전 데뷔서 4쿼터 승부처 6득점…팀 3연승 견인](https://www.topstarnews.net/news/articleView.html?idxno=16299190) — 톱스타뉴스 · 정예린 · 12-11 22:18
+  - [‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약](https://isplus.com/article/view/isp202612110137) — 일간스포츠 · 김희웅 · 12-11 22:07
+    - 같은 기사 1건:
+      - [미주중앙일보](https://www.koreadaily.com/article/20261211043003470) · 기자 미확인 · 부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위 (유사도 0.69)
+  - [[화보] 서울 SK, 잠실에서 4명이 두자릿수 득점하며 KCC에 87-81로 승리](https://jumpball.co.kr/news/newsview.php?ncode=1065618402012601) — 점프볼 · 잠실, 박상혁 · 12-11 22:06
+  - ["톨렌티노에게 맞은 세 방이 결정적이었다" KCC 이상민 감독이 밝힌 패인](http://www.rookie.co.kr/news/articleView.html?idxno=132155) — 루키 · 기자 미확인 · 12-11 21:41
+  - [워니 228번째 더블더블…서울 SK, KCC 추격 뿌리치고 3위](https://www.koreaes.com/news/articleView.html?idxno=407654) — 한국연예스포츠신문 · 김영빈 <redacted> · 12-11 21:15
+  - [[AI상보] '안영준·톨렌티노 복귀+고찬유 데뷔전' SK, KCC 꺾고 단독 3위 도약](https://www.newspim.com/news/view/20261211001081) — 뉴스핌 · 남정훈 · 12-11 21:10
+  - [‘아쉬움 가득’ KCC 이상민 감독 “선수들 초반에 몸이 무거워…”](https://jumpball.co.kr/news/newsview.php?ncode=1065614968567283) — 점프볼 · 잠실, 박효진 · 12-11 21:09
+  - [부상에서 돌아온 톨렌티노·데뷔전 치른 고찬유, 나란히 ‘4쿼터 펄펄’…SK, KCC 잡고 홈에서 반등 성공!](https://sports.khan.co.kr/article/202612112103003) — 스포츠경향 · 윤은용 · 12-11 21:03
+  - ['워니 23점 13리바운드 8어시스트+고찬유 데뷔전' SK, 5할 승률 돌파→단독 3위! KCC 7위 추락 눈물 [MD잠실]](https://mydaily.co.kr/page/view/2026121119334819053) — 마이데일리 · 김경현 <redacted> · 12-11 20:59
+  - [안영준·톨렌티노 복귀+고찬유 가세…숨통 트인 SK, 87점 넣고 KCC 격파](https://www.nocutnews.co.kr/news/6620735) — 노컷뉴스 · 김동욱 <redacted> · 12-11 20:54
+  - [워니·톨렌티노 쌍포에 ‘신인’ 고찬유는 클러치서 빛났다! SK, KCC 제압하고 단독 3위](https://news.google.com/rss/articles/CBMicEFVX3lxTE5jUEYwOU5aSDNmTGtXRkhDX2NjTXhfYWN2UjdaNWt4Zk11ai02cTQ0a2R1emM0UGlGSWlWN1liSEw4SUZDZ184Rjc1aGRtYUVQWWVoUTllMDVhcGJGd2lhQ2FKMzN2QVREM3JfNlBjSWQ?oc=5) — 점프볼 · 기자 미확인 · 12-11 20:49
+  - [[BK 리뷰] 안영준-톨렌티노 복귀, 고찬유 데뷔! ‘완전체 기사단이 온다’ SK, KCC에 신승](https://basketkorea.com/news/newsview.php?ncode=1065613044573130) — 바스켓코리아 · 김성욱 · 12-11 20:37
+  - [활동 - KCC Open House with K-POP!](https://www.korean-culture.org/kocc/view.do?seq=1056342&page=1&pageSize=10&photoPageSize=6&totalCount=0&searchType=menu0023&searchText=&searchCondition=1&ctrcode=) — 문화체육관광부 한국문화원 · 기자 미확인 · 12-11 19:28
+  - [[웜업터뷰] 상승세 이어가려는 KCC, 이상민 감독 “쉬운 실점을 줄여야 한다＂](https://jumpball.co.kr/news/newsview.php?ncode=1065606833154548&dt=m) — 점프볼 · 잠실, 김민주 · 12-11 18:53
+  - [‘오사카 입단’ 일본으로 떠나는 송교창이 KCC 팬들에게 “더 단단해진 모습으로 돌아오겠다”](https://jumpball.co.kr/news/newsview.php?ncode=1065600897881236&dt=m) — 점프볼 · 조영두 · 12-11 17:27
+  - [KCC, 진공 차단기용 세라믹·선박 도료 세계일류상품 18년 연속 선정](https://mbnmoney.mbn.co.kr/mobile/view?news_no=MM1005982093) — 매일경제TV · 길금희 <redacted> · 12-11 16:07
+  - [정재훈 KCC 대표의 명과 암…재선임 여부 '촉각'](https://daily.hankooki.com/news/articleView.html?idxno=1434688) — 데일리한국 · 천소진 <redacted> · 12-11 13:42
+  - [[JB프리뷰] ‘2R 6승 2패’ 상승세 탄 KCC, 부상병동 SK 상대로 3연승 도전](https://jumpball.co.kr/news/newsview.php?ncode=1065579872589770&dt=m) — 점프볼 · 조영두 · 12-11 11:24
+  - [‘나가사키 데뷔 경기서 합격점’ 최준용이 친정팀 KCC에게 “나를 조심해야 할 것”](https://jumpball.co.kr/news/newsview.php?ncode=1065600731521447&dt=m) — 점프볼 · 조영두 · 12-11 10:48
+  - [‘0.5경기 차’ KCC-SK 격돌⋯시즌 세 번째 맞대결](https://www.etoday.co.kr/news/view/2659763) — 이투데이 · 박상군 · 12-11 10:02
+  - [SG, KCC건설에 80억 규모 에코스틸아스콘 공급…민간 개발사업 확대](https://daily.hankooki.com/news/articleView.html?idxno=1434538) — 데일리한국 · 김건우 <redacted> · 12-11 08:49
+    - 같은 기사 1건:
+      - [데일리바이트](https://www.mydailybyte.com/littlebit/news/476047c6-af57-466d-8cac-f42409e79326) · 기자 미확인 · SG, KCC건설에 80억 규모 에코스틸아스콘 공급 계약 (유사도 0.68)
+  - [[BK 프리뷰] ‘전체 3순위 고찬유 데뷔 임박’ SK, 화력 살아난 KCC와 격돌](https://www.basketkorea.com/news/newsview.php?ncode=1065555696370639) — 바스켓코리아 · 김성욱 · 12-11 07:00
+
+## 업체 미지정 사기·주제 기사 (41건)
+
+- ⚠ ['105억 전세사기' 이승기 "재산? 나도 시련 있고 근심 있다" 의미심장[스타이슈]](https://www.starnewskorea.com/star/2026/12/12/2026121220024482892) — 스타뉴스 · 윤상근 · 12-12 20:09 · 주제: 전세사기
+- ⚠ [[수다] 드메템 전세사기 입갤ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ](https://www.inven.co.kr/board/maple/5974/7517826) — 인벤 · 미국 · 12-12 17:06 · 주제: 전세사기
+- ⚠ [인천 부평구, 전세사기 예방 및 부동산 거래질서 확립 캠페인](https://www.sijung.co.kr/news/articleView.html?idxno=443425) — 시정일보 · 강수만 <redacted> · 12-12 16:19 · 주제: 전세사기
+- ⚠ [하남 오피스텔 전세사기 피해… 강성삼 경기도의원, GH 부실 대응 책임 추궁](https://www.dongbangilbo.co.kr/news/articleView.html?idxno=117765) — 동방일보 · 장은기 <redacted> · 12-12 15:57 · 주제: 전세사기
+- ⚠ [“전세 사기 막고 내 집 지킨다”…용인 수지구, 부동산 안전망 구축](https://www.yonginilbo.com/news/article.html?no=112152) — 용인신문 · 박기현 <redacted> · 12-12 14:23 · 주제: 전세사기
+- ⚠ [[단독] 박세미, 전세사기 피해금으로 시작한 나눔… 유기견과 함께한 3년 (인터뷰)](https://www.hankookilbo.com/news/article/A2026121116390005488) — 한국일보 · 조혜진 · 12-12 10:27 · 주제: 전세사기
+- ⚠ [강성삼 의원, “믿었던 공기업 GH마저 전세사기 피해… 신혼부부의 눈물에도 사장의 해명도 사과도 없어”](http://www.yitoday.com/news/articleView.html?idxno=584443) — 경기시사투데이 · 기자 미확인 · 12-12 08:56 · 주제: 전세사기
+- ⚠ [전세사기 피해자 472건 추가 인정…누적 4만2511건](https://www.enewstoday.kr/news/articleView.html?idxno=21144) — 데일리 이코노미 · 김현우 <redacted> · 12-12 07:07 · 주제: 전세사기
+- ⚠ ["월세 50만원 냈다면 102만원"…무주택 직장인 연말정산 꿀팁](https://www.news1.kr/realestate/general/6384320) — 뉴스1 · 오현주 · 12-12 07:05 · 주제: 기획부동산
+- ⚠ [대전 동구, 고3 학생 870여 명 대상 전세사기 예방교육](https://www.timenews.co.kr/article/1789854) — 타임뉴스 · 홍대인 <redacted> · 12-11 23:29 · 주제: 전세사기
+- ⚠ [전세사기피해자등 472건 추가 결정](https://www.hkbs.co.kr/news/articleView.html?idxno=840934) — 환경일보 · 박예진 · 12-11 20:34 · 주제: 전세사기
+- ⚠ [[위클리오늘] 용인 수지구, 전세사기 예방·토지거래 민원 해소에 민관 협력 강화](https://www.weeklytoday.com/news/articleView.html?idxno=805338) — 위클리오늘 · 김삼성 · 12-11 20:01 · 주제: 전세사기
+- ⚠ [경기도의회 강성삼 의원, GH 전세사기 피해 지적…사장 해명·사과 촉구](https://www.webeconomy.co.kr/news/articleView.html?idxno=2413437) — 웹이코노미 · 김민주 · 12-11 19:26 · 주제: 전세사기
+- ⚠ [대전 동구, 고3 수험생 대상 맞춤형 부동산 교육 실시](https://www.kotn.co.kr/news/articleView.html?idxno=120263) — OTN뉴스 · 김정숙 <redacted> · 12-11 18:38 · 주제: 전세사기
+- ⚠ [대전 동구, '전세사기 피해 예방 앞장'... 고3 870여 명 부동산 교육](https://www.newsworker.co.kr/news/articleViewAmp.html?idxno=519310) — 뉴스워커 · 김득영 · 12-11 18:06 · 주제: 전세사기
+- ⚠ [진도군 청년들도 전세사기 예방교육 필요…첫 독립부터 주거 안전 지켜야](https://www.polinews.co.kr/news/articleView.html?idxno=750582) — 폴리뉴스 Polinews · 기자 미확인 · 12-11 17:54 · 주제: 전세사기
+- ⚠ [[지방의회 돋보기] 강성삼 경기도의원 "GH마저 전세사기…사장은 해명도 사과도 없어"](https://www.newscenterkorea.com/news/articleView.html?idxno=3238) — https://www.newscenterkorea.com/ · 윤영은 <redacted> · 12-11 17:26 · 주제: 전세사기
+- ⚠ [국세청, 알박기·골목길 쪼개기 탈세 84명 세무조사](http://www.todaysn.com/454679) — 뉴스팟 · 기자 미확인 · 12-11 15:46 · 주제: 기획부동산
+- ⚠ [전세사기 주택 공매 제도 개선…캠코, 감사원 '사전 컨설팅' 최우수상](https://www.shinailbo.co.kr/news/articleView.html?idxno=5094129) — 신아일보 · 서종규 · 12-11 15:38 · 주제: 전세사기
+- ⚠ [동업 시절 받은 금원에 대해 사기 피소, 불송치 결정 성공 사례](https://www.lawtalk.co.kr/posts/226210) — 로톡 · 기자 미확인 · 12-11 15:23 · 주제: 부동산 사기
+- ⚠ [국세청, 주택공급 가로막는 부동산 탈세 정조준…혐의자 세무조사 나선다](http://www.shinmoongo.net/183531) — 신문고뉴스 · 기자 미확인 · 12-11 15:22 · 주제: 기획부동산
+- ⚠ [은평 재개발 노린 ‘골목길 쪼개기’… 국세청, 지분 쪼개 판 기획부동산 정조준](https://www.epnews.net/news/articleView.html?idxno=42005) — 은평시민신문 · 박은미 <redacted> · 12-11 14:58 · 주제: 기획부동산
+- ⚠ [캠코, 전세사기 피해주택 공매 개선 공로 최우수상 수상](https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=513393) — 핀포인트뉴스 · 구동본 · 12-11 14:47 · 주제: 전세사기
+- ⚠ [캠코, 감사원 사전컨설팅 콘테스트서 ‘최우수상’](https://www.busan.com/view/newsunicollvill/view.php?code=2026121114255149867) — 부산일보 · 부산닷컴 <redacted> · 12-11 14:26 · 주제: 전세사기
+- ⚠ [캠코, 전세사기 피해주택 공매 개선...'사전컨설팅 콘테스트' 최우수상](https://www.gukjenews.com/news/articleView.html?idxno=3779349) — 국제뉴스 · 김옥빈 · 12-11 14:06 · 주제: 전세사기
+  - 같은 기사 1건:
+    - [FETV](https://www.fetv.co.kr/news/articleView.html?idxno=315261) · 최윤석 · 캠코, 전세사기 피해주택 공매 개선…감사원 사전컨설팅 최우수상 (유사도 0.65)
+- ⚠ [경북 전세사기 피해 835건… 성주 4건 모두 불인정](https://m.seongjuro.co.kr/view.php?idx=61580) — 성주신문 · 김지인 · 12-11 13:43 · 주제: 전세사기
+- ⚠ [전세사기 피해자 보증금 3분의 1 지원, 최소보장제 정리](https://www.lawtalk.co.kr/posts/226088) — 로톡 · 기자 미확인 · 12-11 12:47 · 주제: 전세사기
+- ⚠ [국토부, 전세사기 의심 거래 88건 적발…피의심자 22명 수사의뢰](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CZkR2dzJENXFkNW1ZbnFCR2NfUnNwTWR6ZW9Pb1d0V1hrT2ZSV0hwWl9WVUVtN184QkVzMGI2bWtDMlFwbWhXYjk5UUs3Y2dra3dj?oc=5) — 유스연합 · 기자 미확인 · 12-11 12:26 · 주제: 전세사기
+- ⚠ [부산 집값은 제자리, 전셋값은 32개월째 상승…전세가율 90% 넘는 아파트도 등장했다](https://www.patrontimes.co.kr/news/583131) — 패트론타임스 · 김가령 · 12-11 12:14 · 주제: 깡통전세
+- ⚠ [LH 인천본부, 전세사기 피해 지원·공사관리 기간제 8명 모집](https://www.job-post.co.kr/news/articleViewAmp.html?idxno=244595) — 잡포스트 · 전진홍 · 12-11 12:00 · 주제: 전세사기
+- ⚠ [서현진, ’26억’ 깡통 전세 회수 길 열렸다…낙찰자 대금 지급 完→2년 갈등 마침표](https://tvreport.co.kr/entertainment/article/1097818/) — TV리포트 · 기자 미확인 · 12-11 11:46 · 주제: 깡통전세
+- ⚠ [캠코, 전세사기 피해주택 공매 개선 성과로 감사원 최우수상](https://www.g-enews.com/article/Economy/2026/12/202612111106593198ea13369bfa_1) — 글로벌이코노믹 · 이진성 <redacted> · 12-11 11:10 · 주제: 전세사기
+  - 같은 기사 2건:
+    - [중도일보](http://m.joongdo.co.kr/view.php?key=20261211010004013) · 기자 미확인 · 캠코, 전세사기 피해주택 공매 개선으로 감사원 최우수상 (유사도 0.80)
+    - [직썰](https://www.ziksir.com/news/articleView.html?idxno=156704) · 이연주 · 캠코, 전세사기 주택 공매 개선으로 감사원 최우수상 수상 (유사도 0.63)
+- ⚠ [이천시, 고3 예비 사회초년생 대상 ‘찾아가는 전세사기 피해 예방 아카데미’ 운영](https://www.sisamagazine.co.kr/article/1000000001517) — 시사매거진 · 신홍주 · 12-11 11:03 · 주제: 전세사기
+- ⚠ [전세사기 피해자 결정 임차인 75.88%가 2030 청년층…피해 보증금은 3억원 이하 97.7%](http://www.dailypop.kr/news/articleView.html?idxno=105592) — 데일리팝 · 기자 미확인 · 12-11 09:43 · 주제: 전세사기
+- ⚠ [LH, 전세사기 피해 회복 총력... 주택 매입 속도 [뉴스Q]](https://www.newsq.co.kr/news/articleView.html?idxno=501288) — www.newsq.co.kr · 김채완 <redacted> · 12-11 09:17 · 주제: 전세사기
+- ⚠ [[12월 11.(금) 신문클리핑] 이병철 기자의 뉴스를 읽다](https://www.fairn.co.kr/news/articleView.html?idxno=73744) — 공정뉴스 · 이병철 · 12-11 08:10 · 주제: 깡통전세
+- ⚠ [용인특례시 수지구, 전세사기 막을 '민관 방패'…수지구청역서 안심 부동산 캠페인](http://www.ggtimes.co.kr/news/articleView.html?idxno=400245) — 경기타임스 e · 기자 미확인 · 12-11 07:18 · 주제: 전세사기
+- ⚠ [이천시, 고3 학생 대상 '전세사기 피해 예방 교육 확대' 방침](http://www.gyeonggi1news.com/news/view.php?no=41860) — 경기1뉴스 · 기자 미확인 · 12-11 07:14 · 주제: 전세사기
+- ⚠ [한지현, 무릎에 물 차 두 번째 시술까지…피나는 훈련에 '안타까움' [무쇠소녀단3][★밤Tview]](https://news.nate.com/view/20261211n02456) — 네이트 · 배정연 · 12-11 06:01 · 주제: 깡통전세
+- ⚠ [공정률 16%에서 멈춘 공사, 지체상금·선급금 반환 인정](https://www.lawtalk.co.kr/posts/225255) — 로톡 · 기자 미확인 · 12-11 02:53 · 주제: 분양사기
+- ⚠ [주식 카페에 허위 호재 글을 올렸는데 처벌되나요](https://www.lawtalk.co.kr/posts/225116) — 로톡 · 기자 미확인 · 12-11 02:52 · 주제: 기획부동산

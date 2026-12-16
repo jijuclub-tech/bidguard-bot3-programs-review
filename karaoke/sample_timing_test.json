@@ -1,0 +1,49 @@
+{
+ "date": "20261299",
+ "timezone": "Asia/Seoul (KST, UTC+9)",
+ "runs": [
+  {
+   "run_id": "021921",
+   "test": true,
+   "start": "2026-12-13T02:19:21+09:00",
+   "end": "2026-12-13T02:19:37+09:00",
+   "seconds": 16.0,
+   "stages": [
+    {
+     "stage": "new",
+     "pool": "new",
+     "start": "2026-12-13T02:19:21+09:00",
+     "seconds": 15.7,
+     "want": 4,
+     "got": 1,
+     "tried": 1
+    }
+   ],
+   "songs": [
+    {
+     "stage": "new",
+     "title": "짧은머리",
+     "artist": "허각,정은지",
+     "cat": "new",
+     "country": null,
+     "mode": "kytj",
+     "result": "ok:KY",
+     "start": "2026-12-13T02:19:21+09:00",
+     "seconds": 15.7
+    }
+   ],
+   "result": {
+    "n": 1,
+    "target": 1,
+    "by_category": {
+     "new": 1
+    },
+    "exhausted_slots": {
+     "new": 3
+    },
+    "out": "/workspace/karaoke-pc-build/sim/out/test/karaoke_songs_20261299_test.json",
+    "stopped_netfail": false
+   }
+  }
+ ]
+}

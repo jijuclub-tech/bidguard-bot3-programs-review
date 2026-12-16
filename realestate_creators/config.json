@@ -1,0 +1,11 @@
+{
+ "ai_enabled": true,
+ "ai_max_per_day": 40,
+ "ai_gap_min": 20,
+ "ai_gap_max": 40,
+ "chrome_port": 9333,
+ "ai_hours": [
+  11,
+  13
+ ]
+}
