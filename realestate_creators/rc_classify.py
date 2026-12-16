@@ -14,7 +14,23 @@ ACADEMY = ['학원', '수강', '개강', '수강생', '아카데미', '클래스
 EDU = ['강의', '강좌', '입문', '기초', '초보', '왕초보', '가이드', '하는 법', '하는법', '방법', '배우', '공부', '원리', '노하우', '체크리스트', '총정리', '정리', '알아보', '해설', '쉽게', '권리분석', '절차']
 NEWS = ['기사', '뉴스', '속보', '보도', '[단독]', '언론', '신문', '일보', '경제TV', '인용', '앵커', '리포트', '브리핑', '발표', '헤드라인', '조간', '기자']
 EVENT = ['사기', '구속', '사건', '피해', '전세사기', '깡통전세', '횡령', '고소', '재판', '판결', '적발', '수사', '검찰', '경찰', '체포', '징역', '배임', '범죄', '법원', '소송', '논란', '파문', '폭로']
-FRAUD = ['확정수익', '확정 수익', '원금보장', '원금 보장', '수익보장', '수익 보장', '무조건 오른', '무조건 수익', '무조건 돈', '100% 수익', '100%수익', '손실 없', '손해 없', '리스크 없', '월 천만원 보장', '입금하', '입금 후', '선입금', '계좌로 입금', '투자금 입금', '리딩방', '떡상 보장', '대박 보장', '반드시 오릅니다', '절대 안 떨어', '절대 손해']
+FRAUD_STRONG = ['확정수익', '확정 수익', '원금보장', '원금 보장', '수익보장', '수익 보장', '입금하', '입금 후', '선입금', '계좌로 입금', '투자금 입금', '리딩방 입장', '리딩방 가입', '월 천만원 보장', '대박 보장', '떡상 보장']
+FRAUD_HYPE = ['무조건 오른', '무조건 수익', '무조건 돈', '100% 수익', '100%수익', '손실 없', '손해 없', '리스크 없', '반드시 오릅니다', '절대 안 떨어', '절대 손해']
+FRAUD = FRAUD_STRONG + FRAUD_HYPE
+NEGATE = ['않습니다', '않으며', '않습', '속지', '주의', '조심', '사칭', '원하는 분', '원하시는 분', '대상', '하지 않', '금지', '아닙니다', '없습니다']
+
+def fraud_hits(text, words):
+    """부정·경고·수강대상 안내 문맥('~하지 않습니다', '100% 수익을 원하는 분')은 사기 신호로 세지 않는다."""
+    n = 0
+    t = text or ''
+    for w in words:
+        for m in re.finditer(re.escape(w), t):
+            ctx = t[max(0, m.start() - 30): m.end() + 40]
+            if any(x in ctx for x in NEGATE):
+                continue
+            n += 1
+    return n
+
 SUBJ = ['전망', '폭락', '폭등', '망한다', '망합니다', '올라갑니다', '떨어집니다', '지금 사', '지금 팔', '무조건', '반드시', '제 생각', '개인적으로', '저는', '느낌', '예상', '같습니다', '것 같', '믿', '추천', '비추', '대세', '패닉', '버블', '쇼크', '충격', '경악', '난리']
 DATA = ['통계', '실거래', '발표', '자료', '한국부동산원', 'KB', '국토부', '국토교통부', '데이터', '근거', '출처', '조사', '보고서', '법원', '등기', '공시', '지수', '%', '건수', '㎡', '평', '억원', '억 원', '한국은행', '통계청', '시행령', '개정']
 CLICK = ['충격', '경악', '대폭락', '난리', '폭탄', '미쳤', '미친', '지금 안 사면', '역대급', '완전', '대박', 'ㅋㅋ', '!!', '??', '긴급', '망했', '끝났', '절대']
@@ -81,7 +97,9 @@ def classify(title, desc, comments=None, creator_topic='', views=None, likes=Non
     s_edu = cnt(title, EDU) * 2 + cnt(desc, EDU) * 0.5
     s_news = cnt(title, NEWS) * 2 + cnt(desc, NEWS) * 0.5 + (1.5 if creator_topic == '부동산 뉴스' else 0)
     s_event = cnt(title, EVENT) * 2 + cnt(desc, EVENT) * 0.5
-    s_fraud = cnt(head, FRAUD)
+    f_strong = fraud_hits(head, FRAUD_STRONG)
+    f_hype = fraud_hits(head, FRAUD_HYPE)
+    s_fraud = f_strong + f_hype
     sig.update(ad=s_ad, promo=round(s_promo, 1), academy=s_acad, edu=round(s_edu, 1), news=round(s_news, 1), event=round(s_event, 1), fraud=s_fraud)
     # 유형
     if s_ad >= 1:
@@ -102,9 +120,9 @@ def classify(title, desc, comments=None, creator_topic='', views=None, likes=Non
     subj = cnt(head, SUBJ)
     data = cnt(head, DATA)
     sig.update(subj=subj, data=data)
-    if s_fraud >= 1:
+    if f_strong >= 1 or f_hype >= 2:
         asm = '사기성'
-    elif typ in ('광고성', '홍보', '학원') or s_promo >= 8:
+    elif typ in ('광고성', '홍보', '학원') or s_promo >= 8 or f_hype >= 1:
         asm = '홍보성'
     elif subj >= 3 and subj > data / 2 or cnt(title, SUBJ) >= 1 and data < 3:
         asm = '주관적'

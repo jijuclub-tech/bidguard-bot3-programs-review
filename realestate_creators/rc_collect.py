@@ -54,9 +54,7 @@ def collect_youtube(con, cfg, cr, first_run, stats):
         return
     limit = cfg['first_run_per_creator'] if first_run else cfg['daily_per_creator']
     n_new = 0
-    for v in vids:
-        if n_new >= limit:
-            break
+    for v in vids[:limit]:      # 피드의 최신 limit 개 안에서만 새 영상을 본다
         vid = v['videoId']
         exists = con.execute('SELECT id FROM items WHERE item_key=?', ('yt:' + vid,)).fetchone()
         if exists:
@@ -112,9 +110,7 @@ def collect_naver(con, cfg, cr, first_run, stats):
         return
     limit = cfg['first_run_per_creator'] if first_run else cfg['daily_per_creator']
     n_new = 0
-    for e in items:
-        if n_new >= limit:
-            break
+    for e in items[:limit]:
         link = (e.findtext('link') or '').strip().split('?')[0]
         m = re.search(r'/(\d{6,})$', link)
         key = 'nb:%s:%s' % (cr['blog_id'], m.group(1) if m else link)

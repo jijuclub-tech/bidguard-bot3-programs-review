@@ -48,11 +48,12 @@ def norm_text(s):
     return s
 
 def content_hash(creator_id, title, desc):
+    """같은 제목 + 같은 설명(앞 300자)이면 같은 내용(재업로드·전재). 채널 공통 안내문만 같은 다른 영상은 중복이 아니다."""
     d = norm_text(desc)
     if len(d) >= 60:
-        base = 'D:' + d[:400]            # 설명이 충분하면 채널이 달라도 같은 내용(전재·클립)으로 본다
+        base = 'TD:' + norm_text(title) + ':' + d[:300]
     else:
-        base = 'T:%s:%s' % (creator_id, norm_text(title))   # 설명이 짧으면 같은 채널의 같은 제목만
+        base = 'T:%s:%s' % (creator_id, norm_text(title))   # 설명이 짧으면 같은 제작자의 같은 제목만
     return hashlib.sha1(base.encode('utf-8')).hexdigest()
 
 def upsert_creator(con, c):

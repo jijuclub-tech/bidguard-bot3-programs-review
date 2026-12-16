@@ -26,7 +26,7 @@ for cid,topic in EXTRA:
     j=json.load(urllib.request.urlopen(urllib.request.Request(f"{B}/channels/{cid}",headers={'User-Agent':'Mozilla/5.0'}),timeout=30))
     out.append(dict(platform='youtube',name=j['author'],url='https://www.youtube.com/channel/'+j['authorId'],channel_id=j['authorId'],blog_id=None,subscribers=j.get('subCount'),topic=topic,note=''))
     time.sleep(1.5)
-BL=[("jkedu2023","경매·공매"),("jkedu2022","부동산 학원·강사"),("se040217","경매·공매"),("sukgc","부동산 학원·강사"),("navsong06","투자·종합"),("yeonem","경매·공매"),("burglar4","경매·공매"),("auction_hyun","경매·공매"),("newcity9114","청약·분양"),("wnlrosid","청약·분양"),("zzoneok2","재개발·재건축"),("hh_s_bb","투자·종합"),("herbj1004","투자·종합"),("skmkn81","투자·종합"),("ihappy0304","투자·종합"),("sonnynam","부동산 뉴스"),("top-reviewer","부동산 뉴스"),("hs-980-0080","부동산 뉴스"),("kkumbitrealty","투자·종합"),("wolfhan7","부동산 학원·강사")]
+BL=[("jkedu2023","경매·공매"),("jkedu2022","부동산 학원·강사"),("se040217","경매·공매"),("sukgc","부동산 학원·강사"),("navsong06","투자·종합"),("yeonem","경매·공매"),("burglar4","경매·공매"),("auction_hyun","경매·공매"),("newcity9114","청약·분양"),("wnlrosid","청약·분양"),("zzoneok2","재개발·재건축"),("hh_s_bb","투자·종합"),("herbj1004","투자·종합"),("skmkn81","투자·종합"),("ihappy0304","투자·종합"),("sonnynam","부동산 뉴스"),("top-reviewer","부동산 뉴스"),("hs-<PHONE>","부동산 뉴스"),("kkumbitrealty","투자·종합"),("wolfhan7","부동산 학원·강사")]
 import xml.etree.ElementTree as ET
 for b,topic in BL:
     raw=urllib.request.urlopen(urllib.request.Request(f"https://rss.blog.naver.com/{b}.xml",headers={'User-Agent':'Mozilla/5.0'}),timeout=20).read()

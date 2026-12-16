@@ -92,7 +92,7 @@ def resolve_gnews(link):
         return "", type(e).__name__
 
 # ---------- 기사 페이지 -> 기자 ----------
-_BAD_NAME = set("취재 사진 영상 담당 본지 수습 인턴 현직 종합 그래픽 편집 단독 특별 지역 경제 정치 사회 부동산 온라인 인터넷 편집국 디지털 통신원 국제 문화 전문 자체 해당 일간 익명 제보 공동 이하 해외 현지 선임 수석 논설 정책 산업 금융 건설 증권 투자 법조 기획 재계 생활 데일리 뉴스 연합 방송 신문 일보 기자단".split())
+_BAD_NAME = set("취재 사진 영상 담당 본지 수습 인턴 현직 종합 그래픽 편집 단독 특별 지역 경제 정치 사회 부동산 온라인 인터넷 편집국 디지털 통신원 국제 문화 전문 자체 해당 일간 익명 제보 공동 이하 해외 현지 선임 수석 논설 정책 산업 금융 건설 증권 투자 법조 기획 재계 생활 데일리 뉴스 연합 방송 신문 일보 기자단 시민 주민 독자 미국 한국 중국 일본 러시아 영국 독일 프랑스 관리자 운영자 작성자 글쓴이".split())
 _OUTLET = re.compile(r"(뉴스|신문|일보|방송|편집국|미디어|저널|타임스|투데이|경제|통신|닷컴|\.com|\.co\.kr|\.kr|news|times|admin|관리자|운영|기사제공|연합|온라인|웹)", re.I)
 _EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)+")
 _META_KEYS = ["author", "dable:author", "article:author", "og:article:author", "byl", "sailthru.author", "twitter:creator", "article:author_name", "parsely-author", "dc.creator"]
@@ -236,7 +236,7 @@ def export_csv(con, path, day):
     return len(rows)
 
 # ---------- 중복 ----------
-SIM_TH = 0.6
+SIM_TH = 0.5
 
 _PREFIX = re.compile(r"^(\s*[\[\(<【〈][^\]\)>】〉]{1,12}[\]\)>】〉]\s*)+")
 _SUFFIX = re.compile(r"(\s*[\[\(<【〈][^\]\)>】〉]{1,12}[\]\)>】〉])+\s*$")
@@ -261,6 +261,10 @@ def migrate(con):
         con.execute("ALTER TABLE articles ADD COLUMN ai_summary TEXT DEFAULT ''")
     if "ai_source" not in cols:
         con.execute("ALTER TABLE articles ADD COLUMN ai_source TEXT DEFAULT ''")
+    if "excluded" not in cols:
+        con.execute("ALTER TABLE articles ADD COLUMN excluded INTEGER DEFAULT 0")
+    if "exclude_reason" not in cols:
+        con.execute("ALTER TABLE articles ADD COLUMN exclude_reason TEXT DEFAULT ''")
     con.executescript("""CREATE TABLE IF NOT EXISTS duplicates(
       id INTEGER PRIMARY KEY AUTOINCREMENT, dup_url TEXT UNIQUE NOT NULL, dup_title TEXT, press TEXT DEFAULT '', reporter TEXT DEFAULT '',
       published_at TEXT, collected_at TEXT, primary_article_id INTEGER NOT NULL, similarity REAL, match_kind TEXT DEFAULT '');
@@ -311,7 +315,7 @@ def export_csv2(con, path, day):
                          a.title,a.url,a.dup_count,
                          (SELECT group_concat(d.dup_url,' | ') FROM duplicates d WHERE d.primary_article_id=a.id) AS dup_urls,
                          (SELECT group_concat(d.press,' | ') FROM duplicates d WHERE d.primary_article_id=a.id) AS dup_press,
-                         a.company,a.sector,a.query,a.risk_flags,a.snippet,a.ai_summary,a.ai_source FROM articles a
+                         a.company,a.sector,a.query,a.risk_flags,a.snippet,a.ai_summary,a.ai_source,a.excluded,a.exclude_reason FROM articles a
                          WHERE substr(a.collected_at,1,10)=? ORDER BY (a.risk_flags<>'') DESC, a.id""", (day,))
     rows = cur.fetchall(); cols = [d[0] for d in cur.description]
     os.makedirs(os.path.dirname(path), exist_ok=True)

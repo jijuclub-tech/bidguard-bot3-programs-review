@@ -93,13 +93,34 @@ def company_query(c):
         if a not in seen: seen.append(a)
     return "(" + " OR ".join('"%s"' % a for a in seen[:3]) + ")"
 
+def _ex_hit(ex, t):
+    """제외어가 제목에 있는지. '감독'은 '금융감독원/원' 안의 글자로는 치지 않는다."""
+    e = ex.lower()
+    if e == "감독":
+        return re.search(r"(?<!금융)감독(?!당국|기관)", t) is not None
+    return e in t or (len(norm(ex)) >= 2 and norm(ex) in norm(t))
+
+_SCORE = re.compile(r"(?<!\d)\d{2,3}\s*[-:]\s*\d{2,3}(?!\d)")
+SPORT_COMPANIES = {"신한은행", "우리은행", "하나은행", "KB국민은행", "NH농협은행", "인천도시공사", "부산도시공사", "대전도시공사", "KCC", "삼성물산", "한화 건설부문"}
+
 def title_matches(c, title):
-    t = title.lower(); tn = norm(title)
+    t = title.lower()
+    tn = norm(title)
     for ex in c.get("exclude", []):
-        if ex.lower() in t or norm(ex) in tn: return False
+        if _ex_hit(ex, t): return False
+    # 스포츠 구단과 이름이 같은 업체: '71-64' 같은 점수 표기가 있으면 스포츠 기사로 본다
+    if c["name"] in SPORT_COMPANIES and _SCORE.search(title): return False
     for a in set([c["name"]] + c["aliases"]):
         if a.lower() in t or (len(norm(a)) >= 2 and norm(a) in tn): return True
     return False
+
+def is_nonnews(source, url, cfg):
+    s = (source or "").strip().lower(); u = (url or "").lower()
+    for n in cfg.get("nonnews_sources", []):
+        if n.lower() == s: return n
+    for dmn in cfg.get("nonnews_domains", []):
+        if dmn.lower() in u: return dmn
+    return ""
 
 def risk_words(title):
     t = title
@@ -128,7 +149,8 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
     stats = {"ok": 0, "fail": 0, "req_sec": 0.0, "last_err": ""}
     log(base, "시작 slot=%s limit=%s" % (slot, limit))
     t = time.time()
-    comp = jload(os.path.join(base, "companies.json"), {}).get("companies", [])
+    cfg = jload(os.path.join(base, "companies.json"), {})
+    comp = cfg.get("companies", [])
     if limit: comp = comp[:: max(1, len(comp) // limit)][:limit]
     seen_p = os.path.join(base, "state", "seen.json")
     seen = jload(seen_p, {"links": {}, "titles": {}})
@@ -141,9 +163,14 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
     stages["준비"] = round(time.time() - t, 2)
 
     found = {}
+    skipped_nonnews = []
+    skipped_sports = []
     def add(items, sector, company, topic, cutoff):
         for it in items:
             if it["pub"] and it["pub"] < cutoff: continue
+            nn = is_nonnews(it["source"], it["link"], cfg)
+            if nn:
+                skipped_nonnews.append((nn, it["source"], it["title"])); continue
             k = norm(it["title"])
             if it["link"] in seen["links"] or k in seen["titles"]: continue
             a = found.get(it["link"]) or found.get(k)
@@ -183,6 +210,16 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
                 if c["sector"] not in a["sectors"]: a["sectors"].append(c["sector"])
         a["risk_words"] = risk_words(a["title"])
         a["risk"] = bool(a["risk_words"]) or bool(a["topics"])
+    byname = {c["name"]: c for c in comp}
+    kept = []
+    for a in cand:
+        # 다시 붙인 업체 중 제외어에 걸리는 업체를 뺀다 (스포츠 기사 등)
+        a["companies"] = [n for n in a["companies"] if n not in byname or title_matches(byname[n], a["title"])]
+        if not a["companies"] and not a["topics"]:
+            skipped_sports.append(a["title"]); continue
+        if not a["companies"]: a["sectors"] = []
+        kept.append(a)
+    cand = kept
     cand.sort(key=lambda a: a["pub_kst"])  # 먼저 나온 기사가 대표(primary)가 된다
     stages["분류·위험어"] = round(time.time() - t, 2)
 
@@ -198,6 +235,8 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
     for a in cand:
         cut = (time.time() - t_enrich) > budget
         url, st = ("", "budget") if cut else newsdb.resolve_gnews(a["link"])
+        if not cut and not url and (st.startswith("http429") or st.startswith("URLError") or st.startswith("timeout")):
+            time.sleep(30); url, st = newsdb.resolve_gnews(a["link"])   # 한 번만 다시 시도
         if not cut: time.sleep(SLEEP)
         if cut: cnt["budget_cut"] += 1
         if url:
@@ -209,6 +248,9 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
                 if res_fail_streak >= 3:
                     time.sleep(30); res_fail_streak = 0
         a["url"] = url
+        nn = is_nonnews(a["source"], url, cfg)
+        if nn:
+            skipped_nonnews.append((nn, a["source"], a["title"])); continue
         if newsdb.url_known(con, url):
             cnt["known_url"] += 1; continue
         pid, sim, kind = newsdb.find_primary(prims, a["title"], a["pub_kst"], now_e)
@@ -253,7 +295,7 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
     meta = {"slot": slot, "window_hours": hours, "start_kst": fmt(start), "end_kst": "", "requests": nreq,
             "request_ok": stats["ok"], "request_fail": stats["fail"], "last_error": stats["last_err"],
             "companies_searched": len(comp), "candidates": len(cand), "new_articles": len(arts),
-            "duplicates_found": cnt["dup_found"], "known_url_skipped": cnt["known_url"],
+            "duplicates_found": cnt["dup_found"], "skipped_nonnews": len(skipped_nonnews), "skipped_sports_or_excluded": len(skipped_sports), "known_url_skipped": cnt["known_url"],
             "reporter_found": cnt["rep_found"], "reporter_checked": cnt["rep_total"], "reporter_found_rate_pct": rep_rate,
             "url_resolved": cnt["resolved"], "url_resolve_fail": cnt["resolve_fail"], "page_fail": cnt["page_fail"], "budget_cut": cnt["budget_cut"],
             "risk_articles": sum(1 for a in arts if a["risk"]), "stage_seconds": stages, "total_seconds": 0}
@@ -289,6 +331,9 @@ def run(base, slot, limit, hours, copy_dir, auto_state, budget=2400):
         seen["titles"] = {k: v for k, v in seen["titles"].items() if v > cutt}
         jsave(seen_p, seen)
         jsave(os.path.join(base, "state", "last_success.json"), {"end_epoch": time.time(), "end_kst": meta["end_kst"], "slot": slot})
+    if skipped_nonnews or skipped_sports:
+        log(base, "제외: 비뉴스 %d건 %s / 스포츠·제외어 %d건 %s" % (len(skipped_nonnews), json.dumps([x[2][:30] for x in skipped_nonnews][:10], ensure_ascii=False),
+            len(skipped_sports), json.dumps([x[:30] for x in skipped_sports][:10], ensure_ascii=False)))
     if near: log(base, "유사도 0.4~0.6(중복 아님 판정): " + json.dumps(sorted(near, reverse=True)[:15], ensure_ascii=False))
     log(base, "끝 slot=%s 후보=%d 새기사=%d 중복=%d 기자확인=%d/%d(%.1f%%) 위험=%d 요청 %d(실패 %d) 총 %.1f초 단계=%s ok=%s" % (
         slot, len(cand), len(arts), cnt["dup_found"], cnt["rep_found"], cnt["rep_total"], rep_rate, meta["risk_articles"], nreq, stats["fail"],
@@ -354,7 +399,7 @@ def main():
     ap.add_argument("--auto", action="store_true"); ap.add_argument("--slot", choices=["AM", "PM"])
     ap.add_argument("--limit", type=int, default=0); ap.add_argument("--hours", type=int, default=0)
     ap.add_argument("--data-dir", default=HERE)
-    ap.add_argument("--copy-dir", default=r"C:\Users\pcw\BIDGUARD_news_out")
+    ap.add_argument("--copy-dir", default=r"C:\Users\<USER>\BIDGUARD_news_out")
     a = ap.parse_args()
     base = a.data_dir
     lock = os.path.join(base, "state", "run.lock"); os.makedirs(os.path.dirname(lock), exist_ok=True)

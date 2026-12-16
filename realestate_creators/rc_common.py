@@ -21,7 +21,7 @@ def load_config():
     d = {
         'invidious': 'https://yt.chocolatemoo53.com/api/v1',
         'db_path': os.path.join(BASE, 'data', 'creators.db'),
-        'out_dir': r'C:\Users\pcw\BIDGUARD_creators_out' if IS_WIN else os.path.join(BASE, 'out'),
+        'out_dir': r'C:\Users\<USER>\BIDGUARD_creators_out' if IS_WIN else os.path.join(BASE, 'out'),
         'first_run_per_creator': 3,      # 처음 들어오는 채널은 최신 N개
         'daily_per_creator': 5,          # 이후 하루에 채널당 최대 N개 신규
         'comments_per_item': 20,
