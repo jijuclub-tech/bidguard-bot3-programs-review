@@ -1,6 +1,6 @@
 # C:\BIDGUARD\realestate_creators 에 풀어 놓은 뒤 1회 실행: 파이썬 확인, Startup .bat 설치, 루프 시작.
 $base = 'C:\BIDGUARD\realestate_creators'
-New-Item -ItemType Directory -Force -Path "$base\logs","$base\data","$base\shots","C:\Users\pcw\BIDGUARD_creators_out" | Out-Null
+New-Item -ItemType Directory -Force -Path "$base\logs","$base\data","$base\shots","C:\Users\<USER>\BIDGUARD_creators_out" | Out-Null
 $kpy = 'C:\BIDGUARD\karaoke\python\python.exe'
 if (Test-Path $kpy) { "python: karaoke 것을 읽기 전용으로 사용" } else {
   "python: 자체 폴더에 3.12 embed 설치"

@@ -581,10 +581,10 @@
  },
  {
   "platform": "naver_blog",
-  "name": "미아뉴타운 한성부동산(02-980-0080)",
-  "url": "https://blog.naver.com/hs-980-0080",
+  "name": "미아뉴타운 한성부동산(<PHONE>)",
+  "url": "https://blog.naver.com/hs-<PHONE>",
   "channel_id": null,
-  "blog_id": "hs-980-0080",
+  "blog_id": "hs-<PHONE>",
   "subscribers": null,
   "topic": "부동산 뉴스",
   "note": "RSS 확인"

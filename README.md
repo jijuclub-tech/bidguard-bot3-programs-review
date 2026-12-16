@@ -37,7 +37,7 @@ C:\BIDGUARD\karaoke\
   logs\
 ```
 
-`BIDGUARD_karaoke_daily.bat`을 Startup 폴더에 두면 로그인 때 숨김 PowerShell이 `kara_loop.ps1`을 실행한다. 루프는 5분마다 깨어나, KST 03:00 이후 그날 완료 플래그(`logs\done_YYYYMMDD.flag`)가 없으면 수집을 하루 최대 3번 시도한다. 수집이 끝났거나 3번을 다 쓰면 링크 점검을 하루 최대 2번 시도한다. 루프 잠금 파일과 각 스크립트의 잠금 파일로 같은 작업을 겹쳐 돌리지 않는다. 결과 JSON 사본은 `C:\Users\pcw\BIDGUARD_karaoke_out\`에 복사한다. 이 사용자 폴더 구간은 비밀이 아니라서 실행 스크립트는 그대로 두었다.
+`BIDGUARD_karaoke_daily.bat`을 Startup 폴더에 두면 로그인 때 숨김 PowerShell이 `kara_loop.ps1`을 실행한다. 루프는 5분마다 깨어나, KST 03:00 이후 그날 완료 플래그(`logs\done_YYYYMMDD.flag`)가 없으면 수집을 하루 최대 3번 시도한다. 수집이 끝났거나 3번을 다 쓰면 링크 점검을 하루 최대 2번 시도한다. 루프 잠금 파일과 각 스크립트의 잠금 파일로 같은 작업을 겹쳐 돌리지 않는다. 결과 JSON 사본은 `C:\Users\<USER>\BIDGUARD_karaoke_out\`에 복사한다. 2026-12-17 갱신에서 사용자 폴더 구간을 `C:\Users\<USER>`로 바꿨다.
 
 하루 20곡의 칸은 아래와 같다. 칸을 못 채우면 외국곡, 가곡·클래식, 신곡, 옛노래, 동요 순으로 보충한다. `event`와 `military`는 날짜 순번에 따라 그날 하나만 1곡이다.
 
@@ -166,7 +166,7 @@ Linux 박스에서 시뮬레이션까지 했다. 운영자가 보고한 결과�
 
 수동 실행: `python news_collector.py --slot AM [--limit 10] [--hours 12]`. `--limit`은 업체 목록을 듬성듬성 줄인다.
 
-결과 복사 위치의 기본값은 `C:\Users\pcw\BIDGUARD_news_out`이다. 문서의 같은 경로는 `C:\Users\<USER>`로 바꿨고, 실행 기본값은 코드에 그대로 있다.
+결과 복사 위치의 기본값은 `C:\Users\<USER>\BIDGUARD_news_out`이다. 2026-12-17 갱신에서 코드의 실행 기본값도 `C:\Users\<USER>`로 바꿨다.
 
 ### 데이터 소스 (무료)
 
@@ -269,7 +269,7 @@ JSON 겉모양은 `{ "meta", "articles", "duplicates_of_older" }`다. `articles[
 2. 수집. 채널에 기존 항목이 없으면 최신 3개, 이후에는 하루 채널당 신규 최대 5개.
 3. 규칙 분류(`reviewer=rule`, `rule_based=1`).
 4. 선택적 Chrome AI. `config.json` 기준 하루 최대 40건, 질문 사이 20–40초. 캡차, 비정상 트래픽, 로그인 벽, AI 모드 미제공, 일반 검색으로의 이동이 보이면 그날 AI를 멈추고 `shots\`에 화면을 저장한다. 캡차를 풀거나 우회하지 않는다. 전용 `chrome_profile`, 디버그 주소는 `127.0.0.1:9333`만, 창은 화면 밖에 둔다.
-5. `creators_YYYYMMDD.csv`와 `.md`를 출력 폴더에 쓴다. Windows 기본 출력 폴더는 코드상 `C:\Users\pcw\BIDGUARD_creators_out`이다.
+5. `creators_YYYYMMDD.csv`와 `.md`를 출력 폴더에 쓴다. Windows 기본 출력 폴더는 코드상 `C:\Users\<USER>\BIDGUARD_creators_out`이다.
 
 YouTube는 Invidious `https://yt.chocolatemoo53.com/api/v1`의 채널 최신 목록, 영상 상세, 인기 댓글 최대 20개다. 상세가 비면 공개 시청 페이지 HTML에서 `og:title`, `shortDescription`, `viewCount`만 읽는다. `youtube.com/feeds/videos.xml`은 robots.txt가 Disallow라서 쓰지 않는다. 네이버는 `https://rss.blog.naver.com/<id>.xml`이다. 일반 수집 요청 사이는 1–2초다. 로그인과 차단 우회는 없다.
 
@@ -346,7 +346,7 @@ CSV 열: 제작자, 플랫폼, 주제, 제목, 링크, 게시일(KST), 조회수
 - 저장소와 기본 설정에 API 키가 없는 상태가 유지되는가. 새 연동이 키를 소스에 넣도록 만들고 있지는 않은가.
 - Chrome 디버그 포트를 `127.0.0.1`로 묶은 것, 전용 프로필, 캡차 화면을 `shots\`에 남기는 것이 PC 안에서 안전한가. `shots\`와 `chrome_profile\`은 `.gitignore`에 있다.
 - 기자 이메일, 댓글 작성자 표시 이름을 DB에 두는 것이 이 프로그램의 목적에 필요한가. 공개 산출물과 운영 DB의 경계를 어디에 둘 것인가.
-- 코드에 남은 `C:\Users\pcw` 출력 경로는 그 PC의 계정 이름이다. 검수 관점에서 더 가릴 필요가 있는지.
+- 코드에 남은 `C:\Users\<USER>` 출력 경로는 그 PC의 계정 이름이다. 검수 관점에서 더 가릴 필요가 있는지.
 
 ### 뉴스·영상 메타데이터의 법적·저작권 문제
 

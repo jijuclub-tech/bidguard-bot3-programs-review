@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 set DEST=C:\BIDGUARD\realestate_news
-set OUTD=C:\Users\pcw\BIDGUARD_news_out
+set OUTD=C:\Users\<USER>\BIDGUARD_news_out
 if not exist "%DEST%" mkdir "%DEST%"
 if /I not "%~dp0"=="%DEST%\" xcopy /Y /E /I "%~dp0*" "%DEST%\" >nul
 for %%D in (logs out state data) do if not exist "%DEST%\%%D" mkdir "%DEST%\%%D"

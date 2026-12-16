@@ -1,9 +1,20 @@
 # 실행 중에만 생기는 파일. 검수 저장소에는 넣지 않는다.
+.env
+.env.*
 *.db
+*.sqlite
+*.sqlite3
 *.pyc
+*.log
 logs/
 out/
 state/
+data/
+backup/
+backup_*/
 chrome_profile/
 shots/
 __pycache__/
+status.json
+last_run.json
+snapshot.txt

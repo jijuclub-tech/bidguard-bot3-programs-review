@@ -220,30 +220,46 @@ QS = ['상', '중', '하']
 CQS = ['높음', '낮음']
 
 def build_prompt(item, comments):
-    t = (item['title'] or '')[:70]
-    d = re.sub(r'\s+', ' ', re.sub(r'https?://\S+', '', item['description'] or ''))[:150]
-    cm = ' / '.join(re.sub(r'\s+', ' ', c)[:40] for c in comments[:3])
-    p = ('부동산 콘텐츠 평가. 제목:%s 설명:%s 댓글:%s '
-         '아래 형식 한 줄씩만 한국어로 답해줘. 요약=3줄 이내. 유형=광고성,홍보,정보전달,교육,학원,기사전달,사건전달 중 하나. '
-         '평가=객관적,주관적,사기성,홍보성 중 하나. 수준=상,중,하 중 하나. 댓글수준=높음,낮음 중 하나. '
-         '형식 -> 요약=..., 유형=..., 평가=..., 수준=..., 댓글수준=... ') % (t, d, cm)
-    return p[:420]
+    """프롬프트는 짧게: 너무 길면 입력창에서 뒤쪽 지시가 잘려 AI가 형식을 못 본다(04:34 시험)."""
+    t = (item['title'] or '')[:50]
+    d = re.sub(r'\s+', ' ', re.sub(r'https?://\S+', '', item['description'] or ''))[:80]
+    cm = ' / '.join(re.sub(r'\s+', ' ', c)[:30] for c in comments[:2])
+    p = ('부동산 영상/글 평가. 제목:%s 설명:%s 댓글:%s || '
+         '반드시 아래 5줄을 각각 한 줄씩 써줘. '
+         '요약=(내용 2~3문장) 유형=(광고성/홍보/정보전달/교육/학원/기사전달/사건전달 중 하나) '
+         '평가=(객관적/주관적/사기성/홍보성 중 하나) 수준=(상/중/하 중 하나) 댓글수준=(높음/낮음 중 하나)') % (t, d, cm)
+    return p
 
 def _last(txt, key, allowed):
     best = None
     for m in re.finditer(key + r'\s*[=:：]\s*\**\s*([^\n,，/]{1,12})', txt):
-        v = m.group(1).strip().strip('*').strip()
+        v = m.group(1).strip().strip('*()（）[] ').strip()
         for a in allowed:
             if v.startswith(a):
                 best = a
     return best
 
+def answer_region(txt):
+    """페이지 글에서 AI 답만 잘라낸다. 답은 프롬프트 에코 뒤, 'AI 대답에는 오류가' 앞에 온다."""
+    end = txt.find('AI 대답에는 오류가')
+    body = txt[:end] if end > 0 else txt
+    k = body.rfind('에 대한 AI 모드 대답')
+    if k < 0:
+        return body
+    return body[k + len('에 대한 AI 모드 대답'):]
+
 def parse_answer(txt):
-    # 프롬프트 에코에는 '유형=광고성,홍보,...' 처럼 쉼표로 이어진 목록이 있어, 목록의 첫 항목이 잘못 잡히지 않게 마지막 일치만 쓰고
-    # 쉼표 목록(에코)은 정규식에서 [^\n,，/] 로 잘라 값이 한 항목일 때만 인정한다.
-    r = {'type': _last(txt, '유형', TYPES), 'assessment': _last(txt, '평가', ASMS),
-         'quality': _last(txt, '수준', QS), 'comment_quality': _last(txt, '댓글수준', CQS)}
-    m = list(re.finditer(r'요약\s*[=:：]\s*([^\n]{10,400})', txt))
-    r['summary'] = m[-1].group(1).strip() if m else None
+    reg = answer_region(txt)
+    r = {'type': _last(reg, '유형', TYPES), 'assessment': _last(reg, '평가', ASMS),
+         'quality': _last(reg, '(?<!댓글)수준', QS), 'comment_quality': _last(reg, '댓글수준', CQS)}
+    m = re.search(r'요약\s*[=:：]\s*(.+?)(?=\n\s*유형\s*[=:：]|$)', reg, re.S)
+    summ = None
+    if m:
+        summ = re.sub(r'\[강조 표시 (시작|끝)\]', '', m.group(1))
+        summ = re.sub(r'\s+', ' ', summ).strip().strip('()（） ').strip()
+    if not summ:
+        lines = [l.strip() for l in reg.split('\n') if len(l.strip()) >= 30 and not re.match(r'(유형|평가|수준|댓글수준)\s*[=:：]', l.strip())]
+        summ = lines[0] if lines else None
+    r['summary'] = summ[:500] if summ else None
     ok = all(r[k] for k in ('type', 'assessment', 'quality'))
     return r, ok
