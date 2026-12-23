@@ -1,14 +1,22 @@
-# kara_linkcheck_pc.py — 노래방 링크 유효성 릴레이 점검 (하루 100곡, 지출 0: oEmbed 만 사용, songs.js·저장소 수정 없음)
+# kara_linkcheck_pc.py — 노래방 링크 유효성 릴레이 점검 (하루 100곡, 지출 0: oEmbed 만 사용, songs.js·저장소 수정 없음) v3
+# v3 2026-12-20: ① songs.js 최신 사본(state/dedupe/songs_main.js)이 있으면 그것을 기준으로 점검
+#   ② hard_fail_today 는 금영·태진 401(임베드 금지=정상)을 빼고 셈 ③ 실패 코드별 수(codes)와 제안마다 사유(reason) 기록
+#   ④ 삭제 확정은 서로 다른 날짜 2일 이상 실패일 때만(같은 날 재실행은 1일로 셈) — 기존 규칙 유지, 링크·songs.js 삭제 없음
 # 환경변수: LC_SONGS(기본 100), LC_PROPOSE_CAP(기본 10), TEST=1(시험: 상태·보고서를 test 용으로 분리), LC_SELFTEST=1(시험용 가짜 죽은 링크 1개 주입), DAY
 import json,os,re,sys,time,datetime,glob,urllib.request,urllib.parse,urllib.error
-BASE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0,os.path.join(BASE,'app'))
+# v3.2.0: KARA_BASE 를 따르면 시험용 사본(sandbox)에서도 같은 기준으로 동작
+BASE=os.environ.get('KARA_BASE') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 KST=datetime.timezone(datetime.timedelta(hours=9))
 def nowk(): return datetime.datetime.now(KST)
 TEST=os.environ.get('TEST')=='1'; SELF=os.environ.get('LC_SELFTEST')=='1'
 TODAY=os.environ.get('DAY') or nowk().strftime('%Y%m%d')
-NSONGS=int(os.environ.get('LC_SONGS','100')); CAP=int(os.environ.get('LC_PROPOSE_CAP','10'))
-MAXSEC=int(os.environ.get('LC_MAXSEC','2400'))
+# v3.1 2026-12-23: 하루 100 -> 200곡
+import kara_common as _C0
+_RT=_C0.load_routine(BASE)
+# v3.2.0: 기본값은 config\routine.json 의 linkcheck_songs (없으면 200). LC_SONGS 환경변수가 있으면 우선.
+NSONGS=int(os.environ.get('LC_SONGS',str(_RT['linkcheck_songs']))); CAP=int(os.environ.get('LC_PROPOSE_CAP','10'))
+MAXSEC=int(os.environ.get('LC_MAXSEC','4800'))  # v3.1: 200곡에 맞춰 시간 한도 2배(링크 간격 0.4초·429 중단·제안 상한 10 유지)
 STATE=os.path.join(BASE,'state'); DD=os.path.join(STATE,'dedupe'); LOGS=os.path.join(BASE,'logs')
 REPD=os.path.join(BASE,'out','test','linkcheck') if TEST else os.path.join(BASE,'out','linkcheck')
 os.makedirs(REPD,exist_ok=True); os.makedirs(LOGS,exist_ok=True)
@@ -18,6 +26,7 @@ PF=os.path.join(STATE,'linkcheck_proposals_test.json' if TEST else 'linkcheck_pr
 os.environ['KARA_LOG']=os.path.join(LOGS,'linkcheck_%s.log'%TODAY)
 import net
 from net import log
+import kara_common as _C
 def J(p,d=None):
     try:
         with open(p,encoding='utf-8') as f: return json.load(f)
@@ -66,7 +75,10 @@ def parse_songs_js(path):
         if main or alts: out.append(dict(key='js:'+m.group(1)+'|'+m.group(2),src='songs.js',title=m.group(1),artist=m.group(2),main=main,alts=alts))
     return out
 songs=[]
-sp=os.path.join(DD,'songs_b.js'); sp=sp if os.path.exists(sp) else os.path.join(DD,'songs_a.js')
+sp=os.path.join(DD,'songs_main.js')
+if not os.path.exists(sp):
+    sp=os.path.join(DD,'songs_b.js'); sp=sp if os.path.exists(sp) else os.path.join(DD,'songs_a.js')
+SONGS_SRC=os.path.basename(sp)
 songs+=parse_songs_js(sp)
 for f in sorted(glob.glob(os.path.join(BASE,'out','batches','karaoke_songs_*.json'))):
     d=os.path.basename(f)[14:22]
@@ -93,6 +105,14 @@ def oembed(i):
         return 'temp',e.code
     except BaseException as e: return 'temp',type(e).__name__
 state_cnt=dict(checked=0,ok=0,temp_fail=0,hard_fail=0,deleted_confirmed=0)
+CODES={}
+def note_code(role,kind,code):
+    k='%s:%s'%(role or '?',code)
+    CODES[k]=CODES.get(k,0)+1
+    if kind=='ok':
+        state_cnt['ok']+=1
+    if kind=='hard' and not (role in ('tj','ky') and code==401):
+        state_cnt['hard_fail']+=1
 consec429=[0]; abort=[False]
 def check_one(i,role,song_key,rec,first_try=True):
     kind,code=oembed(i)
@@ -117,7 +137,7 @@ def apply(i,role,song_key,kind,code):
         # 금영 KY·태진 TJ 대표 영상은 oEmbed 401(임베드 금지; 게임은 kyv 또는 링크 아웃 사용)이 정상이라 삭제로 보지 않음. kyv·alts 의 401 은 재생 불가로 셈
         if role in ('tj','ky') and code==401: e.update(status='ok',last_ok=TODAY,note='ky/tj 401 = 임베드 금지(정상, kyv 또는 링크 아웃 사용)'); return
         if TODAY not in e['hard_days']: e['hard_days'].append(TODAY)
-        e['status']='deleted_confirmed' if len(e['hard_days'])>=2 else 'suspect'
+        e['status']='deleted_confirmed' if len(set(e['hard_days']))>=2 else 'suspect'
     else:
         if TODAY not in e['temp_days']: e['temp_days'].append(TODAY)
         if e.get('status')!='deleted_confirmed': e['status']='suspect' if e.get('hard_days') else 'temp'
@@ -130,7 +150,8 @@ for i in rc:
     if time.monotonic()-T0>MAXSEC or abort[0]: break
     e=IDS[i]; kind,code=check_one(i,e.get('role',''),e.get('song',''),e)
     state_cnt['checked']+=1; rc_done+=1
-    state_cnt['ok' if kind=='ok' else 'temp_fail' if kind=='temp' else 'hard_fail']+=1
+    state_cnt['ok' if kind=='ok' else 'temp_fail' if kind=='temp' else 'hard_fail']+=0
+    note_code(e.get('role',''),kind,code)
     apply(i,e.get('role',''),e.get('song',''),kind,code)
 endst(s,links=rc_done); W(SF,ST)
 # 2) 오늘 구간: 커서부터 NSONGS곡의 대표(ky·kyv·tj)와 alts
@@ -149,7 +170,7 @@ for sg in batch:
         kind,code=check_one(i,role,sg['key'],sg); n+=1; state_cnt['checked']+=1
         if kind=='temp': temp_retry.append((i,role,sg['key'])); 
         else:
-            state_cnt['ok' if kind=='ok' else 'hard_fail']+=1; apply(i,role,sg['key'],kind,code); IDS[i]['last_check']=TODAY
+            state_cnt['ok' if kind=='ok' else 'hard_fail']+=0; note_code(role,kind,code); apply(i,role,sg['key'],kind,code); IDS[i]['last_check']=TODAY
         seen_today.add(i)
         if abort[0]: break
     processed+=1
@@ -166,7 +187,7 @@ for rnd in range(2):
         kind,code=check_one(i,role,sk,None); tried+=1
         if kind=='temp': nxt.append((i,role,sk)); IDS.setdefault(i,{})['last_code']=code
         else:
-            state_cnt['ok' if kind=='ok' else 'hard_fail']+=1; apply(i,role,sk,kind,code); IDS[i]['last_check']=TODAY
+            state_cnt['ok' if kind=='ok' else 'hard_fail']+=0; note_code(role,kind,code); apply(i,role,sk,kind,code); IDS[i]['last_check']=TODAY
     left=nxt
 for i,role,sk in left:
     state_cnt['temp_fail']+=1; apply(i,role,sk,'temp',IDS.get(i,{}).get('last_code','temp')); IDS[i]['last_check']=TODAY
@@ -200,14 +221,14 @@ for k in queue:
             elif alive_alts: actions.append(dict(link=i,role=role,action='replace_with_alt_as_감상용',with_id=alive_alts[0],note='살아 있는 대체영상 중 첫째를 대표로(반주 없음 표시)'))
             else: actions.append(dict(link=i,role=role,action='remove_song_or_re-search',note='살아 있는 대체 링크 없음: 금영·태진 재검색 또는 곡 삭제 검토'))
         else: actions.append(dict(link=i,role='alt',action='remove_alt',note='대체영상 삭제'))
-    pr=dict(song=k,title=sg['title'],artist=sg['artist'],src=sg['src'],dead_ids=dead,first_recorded_seq=min(IDS[i].get('seq',0) for i in dead),hard_days={i:IDS[i].get('hard_days') for i in dead},actions=actions,confirmed_on=TODAY,seconds=round(time.monotonic()-t1,2))
+    pr=dict(song=k,title=sg['title'],artist=sg['artist'],src=sg['src'],dead_ids=dead,first_recorded_seq=min(IDS[i].get('seq',0) for i in dead),hard_days={i:IDS[i].get('hard_days') for i in dead},reason={i:{403:'비공개 또는 접근 제한(oEmbed 403)',404:'삭제·없음(oEmbed 404)',400:'잘못된 번호(oEmbed 400)',401:'임베드 금지(oEmbed 401)'}.get(IDS[i].get('last_code'),'코드 %s'%IDS[i].get('last_code')) for i in dead},actions=actions,confirmed_on=TODAY,seconds=round(time.monotonic()-t1,2))
     P['songs'][k]=pr; proposals.append(pr); handled+=1
 W(PF,P)
 endst(s,handled=handled,queue_len=len(queue),cap=CAP)
 state_cnt['deleted_confirmed']=sum(1 for e in IDS.values() if e.get('status')=='deleted_confirmed')
 R.update(checked=state_cnt['checked'],ok=state_cnt['ok'],temp_fail=state_cnt['temp_fail'],hard_fail_today=state_cnt['hard_fail'],deleted_confirmed=state_cnt['deleted_confirmed'],
    suspect_now=sum(1 for e in IDS.values() if e.get('status')=='suspect'),temp_now=sum(1 for e in IDS.values() if e.get('status')=='temp'),
-   aborted_429=abort[0],proposals=proposals,songs_checked=processed,
+   aborted_429=abort[0],proposals=proposals,songs_checked=processed,codes=CODES,songs_js_source=SONGS_SRC,version=_C.VERSION,
    note='checked=오늘 점검한 링크 수(재확인 포함). 링크는 첫 실패에서 지우지 않음. songs.js·저장소 미수정, 제안만 기록(다음 PR용).')
 R['end']=nowk().isoformat(timespec='seconds'); R['seconds']=round(time.monotonic()-T0,1)
 W(REP,R); W(SF,ST)

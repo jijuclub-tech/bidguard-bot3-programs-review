@@ -33,6 +33,7 @@ namespace BgMon {
     [DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int cx, int cy, uint flags);
     [DllImport("user32.dll")] static extern bool ReleaseCapture();
     [DllImport("user32.dll")] static extern IntPtr SendMessage(IntPtr h, int msg, IntPtr w, IntPtr l);
+    [DllImport("user32.dll")] static extern bool DestroyIcon(IntPtr h);
     const int WM_MOUSEACTIVATE = 0x0021, MA_NOACTIVATE = 3, WM_NCLBUTTONDOWN = 0xA1, HTCAPTION = 2;
 
     public static string MonDir = @"C:\BIDGUARD\monitor";
@@ -47,6 +48,9 @@ namespace BgMon {
     Font fTitle, fName, fSmall;
     DateTime lastCheck = DateTime.MinValue;
     int W = 290, H = 116, B = 40;
+    int trayColorKey = -1;
+    DateTime lastErrLog = DateTime.MinValue;
+    string lastErrMsg = "";
 
     public MonitorForm() {
       posFile = Path.Combine(MonDir, "pos.txt");
@@ -361,7 +365,7 @@ namespace BgMon {
         if (!string.IsNullOrEmpty(nr)) { DateTime t2; if (TryParseKst(nr, out t2)) { if (t2 > now) p.Next = FmtT(t2, now); } else p.Next = nr; }
         if (!loop && !collecting && !linking && p.State != "error") { p.State = "error"; p.Detail = "루프 꺼짐 · " + p.Detail; }
       }
-      if (p.Next == "-" || js == null) p.Next = NextOf(now, new int[] { 3 });
+      if (p.Next == "-" || js == null) p.Next = NextOf(now, new int[] { 3, 15 });
       // 오늘 결과 곡 수
       string batch = Path.Combine(b, @"out\batches\karaoke_songs_" + day + ".json");
       if (done && File.Exists(batch) && File.GetLastWriteTime(batch).Date == DateTime.Now.Date && !p.Detail.Contains("링크")) {
@@ -372,8 +376,8 @@ namespace BgMon {
 
     void CheckNews(Prog p, List<string> cmds, DateTime now) {
       string b = p.Base;
-      if (!Directory.Exists(b)) { p.State = "missing"; p.Detail = "설치 중/없음"; p.Last = "-"; p.Next = NextOf(now, new int[] { 9, 15 }); return; }
-      if (!File.Exists(Path.Combine(b, "news_collector.py"))) { p.State = "missing"; p.Detail = "설치 중"; p.Last = "-"; p.Next = NextOf(now, new int[] { 9, 15 }); return; }
+      if (!Directory.Exists(b)) { p.State = "missing"; p.Detail = "설치 중/없음"; p.Last = "-"; p.Next = NextOf(now, new int[] { 9, 12, 15, 21 }); return; }
+      if (!File.Exists(Path.Combine(b, "news_collector.py"))) { p.State = "missing"; p.Detail = "설치 중"; p.Last = "-"; p.Next = NextOf(now, new int[] { 9, 12, 15, 21 }); return; }
       bool loop = AnyCmd(cmds, @"realestate_news.*loop\.ps1") || AnyCmd(cmds, @"loop\.ps1.*realestate_news");
       string lk = Path.Combine(b, @"state\run.lock");
       bool running = (File.Exists(lk) && (DateTime.Now - File.GetLastWriteTime(lk)).TotalHours < 2) || AnyCmd(cmds, "news_collector\\.py.*--(auto|slot)");
@@ -392,7 +396,7 @@ namespace BgMon {
       else if (!loop) { p.State = "error"; p.Detail = "루프 꺼짐"; }
       else if (lastFail) { p.State = "error"; p.Detail = "마지막 실행 실패"; }
       else { p.State = "idle"; p.Detail = lastEnd != null ? SummarizeNews(lastEnd) : "대기"; }
-      p.Next = NextOf(now, new int[] { 9, 15 });
+      p.Next = NextOf(now, new int[] { 9, 12, 15, 21 });
     }
     static string SummarizeNews(string L) {
       Match m = Regex.Match(L, "새기사=(\\d+)");
@@ -444,13 +448,23 @@ namespace BgMon {
         string tip = sb.ToString(); if (tip.Length > 63) tip = tip.Substring(0, 63);
         tray.Text = tip;
         Icon old = tray.Icon;
-        tray.Icon = MakeIcon(Overall());
-        if (old != null) old.Dispose();
+        Color oc = Overall();
+        int key = oc.ToArgb();
+        if (old == null || key != trayColorKey) {
+          tray.Icon = MakeIcon(oc);
+          trayColorKey = key;
+          if (old != null) { IntPtr oh = old.Handle; old.Dispose(); DestroyIcon(oh); }
+        }
         Invalidate();
         KeepTop();
         WriteSnapshot(now);
       } catch (Exception ex) {
-        try { File.AppendAllText(Path.Combine(MonDir, "monitor.log"), DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + " 갱신 오류: " + ex.Message + "\r\n", Encoding.UTF8); } catch {}
+        try {
+          if (ex.Message != lastErrMsg || (DateTime.Now - lastErrLog).TotalMinutes >= 10) {
+            File.AppendAllText(Path.Combine(MonDir, "monitor.log"), DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss") + " 갱신 오류: " + ex.Message + "\r\n", Encoding.UTF8);
+            lastErrLog = DateTime.Now; lastErrMsg = ex.Message;
+          }
+        } catch {}
       }
     }
     void WriteSnapshot(DateTime now) {
@@ -471,7 +485,8 @@ namespace BgMon {
           using (Pen p = new Pen(Color.White, 1.2f)) g.DrawEllipse(p, 1, 1, 13, 13);
         }
         IntPtr h = bmp.GetHicon();
-        return (Icon)Icon.FromHandle(h).Clone();
+        try { using (Icon tmp = Icon.FromHandle(h)) { return (Icon)tmp.Clone(); } }
+        finally { DestroyIcon(h); }
       }
     }
     protected override void OnFormClosed(FormClosedEventArgs e) { tray.Visible = false; base.OnFormClosed(e); }
