@@ -1,0 +1,11 @@
+{
+  "_comment": "BIDGUARD 노래방 수집기 v3.2.0 외부 설정. 루프가 1분마다 다시 읽음. auto_merge 는 항상 false 로 처리(병합은 대표 승인 후에만).",
+  "version": "3.2.0",
+  "day_target": 40,
+  "sessions": ["03:00", "15:00"],
+  "session1_target": 20,
+  "linkcheck_songs": 200,
+  "pr_mode": "create",
+  "auto_backfill": true,
+  "auto_merge": false
+}
